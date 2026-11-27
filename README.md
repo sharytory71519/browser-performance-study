@@ -1,6 +1,6 @@
 # Browser performance study
 
-This repository has the code and data for my research project for the Student Research Challenge 2026 (Arsenii Kolesnyk, student ID 71519).
+This repository has the code and data for the research project (Arsenii Kolesnyk, ID 71519).
 
 I compared how much RAM and CPU Google Chrome, Microsoft Edge, Brave and Mozilla Firefox use, and how fast they load pages, when they all get exactly the same work: 1, 5, 10 and 20 open tabs of real websites. Everything was run on my own PC (AMD Ryzen 5 5600, 16 GB RAM, Windows 11) in November 2026, so the results only apply to this setup and these browser versions.
 
