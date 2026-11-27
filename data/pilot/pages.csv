@@ -1,0 +1,81 @@
+run_id,browser,tabs,rep,tab_index,url,final_url,title,ok,error,load_ms,dcl_ms,ttfb_ms,resources_capped250,selenium_wall_ms,suspect,attempt
+r1_firefox_20tabs,firefox,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,367,257,105,21,376.8,0,1
+r1_firefox_20tabs,firefox,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,330,307,83,71,332.4,0,1
+r1_firefox_20tabs,firefox,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1552,1068,635,144,1554.2,0,1
+r1_firefox_20tabs,firefox,20,1,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,1008,990,149,16,2069.2,0,1
+r1_firefox_20tabs,firefox,20,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,837,830,90,250,874.4,0,1
+r1_firefox_20tabs,firefox,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,272,227,88,64,274.5,0,1
+r1_firefox_20tabs,firefox,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,552,323,111,94,556.0,0,1
+r1_firefox_20tabs,firefox,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,833,257,56,142,859.7,0,1
+r1_firefox_20tabs,firefox,20,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,263,243,80,19,269.0,0,1
+r1_firefox_20tabs,firefox,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,767,481,168,45,770.8,0,1
+r1_firefox_20tabs,firefox,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,3190,677,179,87,3194.4,0,1
+r1_firefox_20tabs,firefox,20,1,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,632,550,133,54,638.0,0,1
+r1_firefox_20tabs,firefox,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2124,1590,359,192,2126.5,0,1
+r1_firefox_20tabs,firefox,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,3647,3368,3051,57,3649.9,0,1
+r1_firefox_20tabs,firefox,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1505,373,83,193,1507.7,0,1
+r1_firefox_20tabs,firefox,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,573,361,77,136,578.4,0,1
+r1_firefox_20tabs,firefox,20,1,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,1637,1055,291,100,1641.3,0,1
+r1_firefox_20tabs,firefox,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,2161,673,486,74,2165.7,0,1
+r1_firefox_20tabs,firefox,20,1,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,1126,421,41,98,1131.0,0,1
+r1_firefox_20tabs,firefox,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,601,239,98,82,605.0,0,1
+r1_chrome_20tabs,chrome,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,326.90000000037253,265.19999999925494,101.59999999962747,22,353.5,0,1
+r1_chrome_20tabs,chrome,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,571.9000000003725,343.80000000074506,80.70000000111759,85,584.7,0,1
+r1_chrome_20tabs,chrome,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1091.5999999996275,1087,617.9000000003725,104,1149.4,0,1
+r1_chrome_20tabs,chrome,20,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1132.9000000003725,907.5,124,27,2108.7,0,1
+r1_chrome_20tabs,chrome,20,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,948,854.5,77.89999999850988,250,980.7,0,1
+r1_chrome_20tabs,chrome,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,272.2999999988824,217.5,75.59999999962747,62,291.3,0,1
+r1_chrome_20tabs,chrome,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,578,239.59999999962747,82.59999999962747,91,610.3,0,1
+r1_chrome_20tabs,chrome,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1637.8999999985099,273.69999999925494,48.899999998509884,152,1648.5,0,1
+r1_chrome_20tabs,chrome,20,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,300.3999999985099,279.3999999985099,84.89999999850988,19,316.2,0,1
+r1_chrome_20tabs,chrome,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,564.5999999996275,470.09999999962747,72.09999999962747,44,575.4,0,1
+r1_chrome_20tabs,chrome,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2939.300000000745,861.7000000011176,180.09999999962747,87,2951.9,0,1
+r1_chrome_20tabs,chrome,20,1,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,542.2000000011176,454.09999999962747,85.09999999962747,50,563.3,0,1
+r1_chrome_20tabs,chrome,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1865.5,1135.300000000745,239.80000000074506,196,1878.8,0,1
+r1_chrome_20tabs,chrome,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,3316.7999999988824,3065,2787.699999999255,56,3334.0,0,1
+r1_chrome_20tabs,chrome,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1854.5,571.7000000011176,75.40000000037253,206,1897.3,0,1
+r1_chrome_20tabs,chrome,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,All Categories - Twitch,1,,1588.300000000745,557.5,72.80000000074506,150,1601.9,0,1
+r1_chrome_20tabs,chrome,20,1,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1795.2000000011176,735.9000000003725,244.90000000037253,137,1812.1,0,1
+r1_chrome_20tabs,chrome,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,881,264.2000000011176,31.300000000745058,64,896.2,0,1
+r1_chrome_20tabs,chrome,20,1,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,864.5,248,40.70000000111759,84,877.2,0,1
+r1_chrome_20tabs,chrome,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,2276.39999999851,450.69999999925494,143.7999999988824,150,2290.1,0,1
+r1_edge_20tabs,edge,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,390,326.7999999988824,91.39999999850988,25,490.9,0,1
+r1_edge_20tabs,edge,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,550.1999999992549,342.09999999962747,84.30000000074506,85,593.4,0,1
+r1_edge_20tabs,edge,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1004.0999999996275,994.5999999996275,512,104,1044.3,0,1
+r1_edge_20tabs,edge,20,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1114.199999999255,875.2999999988824,102.79999999888241,25,2175.2,0,1
+r1_edge_20tabs,edge,20,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,830.6000000014901,734.3000000007451,64.40000000037253,250,880.0,0,1
+r1_edge_20tabs,edge,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,266.90000000037253,216.69999999925494,77.19999999925494,62,303.9,0,1
+r1_edge_20tabs,edge,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,569.1999999992549,245.40000000037253,76.90000000037253,91,612.3,0,1
+r1_edge_20tabs,edge,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,843.3000000007451,265.59999999962747,42.90000000037253,145,870.2,0,1
+r1_edge_20tabs,edge,20,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,276,252.30000000074506,85.90000000037253,20,298.9,0,1
+r1_edge_20tabs,edge,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,524.4000000003725,357.7000000011176,46.80000000074506,44,544.6,0,1
+r1_edge_20tabs,edge,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2915.5,825.6999999992549,166.7999999988824,87,2984.0,0,1
+r1_edge_20tabs,edge,20,1,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,476.69999999925494,413.5,104.09999999962747,50,521.8,0,1
+r1_edge_20tabs,edge,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1557.199999999255,910,138.59999999962747,195,1576.1,0,1
+r1_edge_20tabs,edge,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,2747.9000000003725,2568.9000000003725,2290.199999999255,54,2797.0,0,1
+r1_edge_20tabs,edge,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1796.4000000003725,490.40000000037253,77.30000000074506,207,1838.3,0,1
+r1_edge_20tabs,edge,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,658.8000000007451,442.80000000074506,81.59999999962747,136,692.7,0,1
+r1_edge_20tabs,edge,20,1,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,951.7000000011176,737.7000000011176,237.7000000011176,42,1006.9,0,1
+r1_edge_20tabs,edge,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1303.699999999255,725.0999999996275,390.09999999962747,59,1336.9,0,1
+r1_edge_20tabs,edge,20,1,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,822.9000000003725,427,35.29999999888241,88,857.3,0,1
+r1_edge_20tabs,edge,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,5943.300000000745,505.90000000037253,174.09999999962747,167,5973.5,0,1
+r1_brave_20tabs,brave,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,339,291.5,107.20000000111759,22,364.9,0,1
+r1_brave_20tabs,brave,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,627.1000000014901,355.7000000011176,84.30000000074506,84,641.0,0,1
+r1_brave_20tabs,brave,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1094,1086.9000000003725,596.4000000003725,104,1143.1,0,1
+r1_brave_20tabs,brave,20,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,967.9000000003725,410,103.60000000149012,32,2060.5,0,1
+r1_brave_20tabs,brave,20,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,979.2999999988824,927.6999999992549,89.59999999962747,250,1024.0,0,1
+r1_brave_20tabs,brave,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,311,258.30000000074506,93.19999999925494,62,347.7,0,1
+r1_brave_20tabs,brave,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,666.2999999988824,378.69999999925494,89.5,91,685.8,0,1
+r1_brave_20tabs,brave,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1021.9000000003725,303.59999999962747,67.90000000037253,144,1071.4,0,1
+r1_brave_20tabs,brave,20,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,299.09999999962747,281.5,82.79999999888241,19,317.2,0,1
+r1_brave_20tabs,brave,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,579.5999999996275,443.09999999962747,52.5,44,596.1,0,1
+r1_brave_20tabs,brave,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,3061.800000000745,899.8000000007451,187.30000000074506,87,3079.7,0,1
+r1_brave_20tabs,brave,20,1,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,576,475,83.70000000111759,59,619.6,0,1
+r1_brave_20tabs,brave,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1928.2999999988824,1383.2999999988824,409.2999999988824,185,1942.6,0,1
+r1_brave_20tabs,brave,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,0,timeout,0,614.0999999996275,301.69999999925494,55,60018.4,0,1
+r1_brave_20tabs,brave,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1939.199999999255,594.2999999988824,82.29999999888241,207,1968.3,0,1
+r1_brave_20tabs,brave,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,All Categories - Twitch,1,,1581.699999999255,532.4000000003725,80,150,1600.7,0,1
+r1_brave_20tabs,brave,20,1,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1609.7999999988824,729.0999999996275,233.5,136,1719.8,0,1
+r1_brave_20tabs,brave,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,893.5,333.90000000037253,63.100000001490116,62,913.7,0,1
+r1_brave_20tabs,brave,20,1,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,942.3000000007451,321.59999999962747,37.80000000074506,85,959.6,0,1
+r1_brave_20tabs,brave,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,2951.2999999988824,486.3999999985099,138.89999999850988,160,2971.8,0,1
