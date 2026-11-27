@@ -1,0 +1,21 @@
+{
+  "browsers": {
+    "chrome":  {"path": "C:/Program Files/Google/Chrome/Application/chrome.exe",              "process": "chrome.exe",  "driver_path": null},
+    "edge":    {"path": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",       "process": "msedge.exe",  "driver_path": null},
+    "brave":   {"path": "C:/Program Files/BraveSoftware/Brave-Browser/Application/brave.exe", "process": "brave.exe",   "driver_path": null},
+    "firefox": {"path": "C:/Program Files/Mozilla Firefox/firefox.exe",                       "process": "firefox.exe", "driver_path": null}
+  },
+  "tab_counts": [1, 5, 10, 20],
+  "repetitions": 5,
+  "seed": 71519,
+  "window_size": [1600, 900],
+  "page_load_timeout_s": 60,
+  "gap_between_tabs_s": 2,
+  "settle_s": 10,
+  "steady_window_s": 30,
+  "sample_interval_s": 1.0,
+  "cooldown_s": 15,
+  "idle_cpu_threshold_pct": 10,
+  "max_idle_wait_s": 90,
+  "warmup_tabs": 5
+}

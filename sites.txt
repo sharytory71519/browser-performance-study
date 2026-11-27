@@ -1,0 +1,29 @@
+# Test websites, one URL per line. Lines starting with # are ignored.
+# A run with N tabs opens the FIRST N sites in this order, so the 5-tab set is
+# contained in the 10-tab set, which is contained in the 20-tab set.
+# Sites were chosen to need no login and to mix page types (reference, news,
+# shopping, developer, media). If the pilot shows a captcha / "access denied"
+# page for any site, replace it BEFORE the main experiment and note the change.
+# Pilot 1 (26 Nov 2026) replaced: ikea.com/pl/en (404 page), imdb.com (blank bot
+# challenge), openstreetmap.org (429 rate limit), nytimes.com (captcha in Chromium
+# browsers only) - see PROTOCOL.md deviations log.
+https://en.wikipedia.org/wiki/Web_browser
+https://www.bbc.com/news
+https://github.com/microsoft/vscode
+https://www.youtube.com/
+https://www.ikea.com/pl/pl/
+https://developer.mozilla.org/en-US/docs/Web/JavaScript
+https://www.theguardian.com/international
+https://www.onet.pl/
+https://www.python.org/
+https://www.apple.com/
+https://www.cnn.com/
+https://www.samsung.com/pl/
+https://www.microsoft.com/en-us/
+https://www.w3schools.com/
+https://www.theverge.com/
+https://www.twitch.tv/directory
+https://www.spotify.com/
+https://www.lonelyplanet.com/
+https://www.aljazeera.com/
+https://weather.com/

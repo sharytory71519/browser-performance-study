@@ -1,0 +1,5 @@
+browser,runs_total,runs_ok,retries,pages_failed,min_available_mb,uss_fallbacks,processes_killed_after,discarded_tabs,extra_tabs_runs
+brave,1,1,0,0,8891.3,0,0,0.0,0
+chrome,1,1,0,0,8954.5,0,0,0.0,0
+edge,1,1,0,0,8822.2,0,0,0.0,0
+firefox,1,1,0,0,7826.0,0,0,,0

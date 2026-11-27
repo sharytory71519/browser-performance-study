@@ -1,0 +1,8 @@
+metric,tabs,brave,chrome,edge,firefox
+cpu_loading_pct,20,3.0,1.0,2.0,4.0
+cpu_steady_pct,20,1.0,2.0,3.0,4.0
+dcl_median_ms,20,3.0,2.0,4.0,1.0
+page_load_median_ms,20,2.0,4.0,3.0,1.0
+rss_steady_mean_mb,20,2.0,3.0,1.0,4.0
+uss_peak_mb,20,2.0,1.0,3.0,4.0
+uss_steady_mean_mb,20,1.0,3.0,2.0,4.0
