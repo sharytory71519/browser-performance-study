@@ -1,0 +1,99 @@
+{
+  "recorded": "2026-11-26T14:56:09",
+  "os": "Windows-11-10.0.26100-SP0",
+  "os_caption": "Microsoft Windows 11 IoT Enterprise LTSC",
+  "os_build": "26100",
+  "cpu": "AMD Ryzen 5 5600 6-Core Processor",
+  "physical_cores": 6,
+  "logical_cpus": 12,
+  "ram_gb": 15.9,
+  "power_plan": "Power Scheme GUID: 4d269823-589a-49e6-aaa7-b3b1311e00d4  (Ultimate Performance)",
+  "python": "3.15.2",
+  "psutil": "7.2.2",
+  "selenium": "4.54.0",
+  "browsers": {
+    "chrome": {
+      "path": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+      "version": "158.0.8127.89"
+    },
+    "edge": {
+      "path": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+      "version": "158.0.4370.45"
+    },
+    "brave": {
+      "path": "C:/Program Files/BraveSoftware/Brave-Browser/Application/brave.exe",
+      "version": "158.1.100.59"
+    },
+    "firefox": {
+      "path": "C:/Program Files/Mozilla Firefox/firefox.exe",
+      "version": "161.0"
+    }
+  },
+  "config": {
+    "browsers": {
+      "chrome": {
+        "path": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+        "process": "chrome.exe",
+        "driver_path": null
+      },
+      "edge": {
+        "path": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+        "process": "msedge.exe",
+        "driver_path": null
+      },
+      "brave": {
+        "path": "C:/Program Files/BraveSoftware/Brave-Browser/Application/brave.exe",
+        "process": "brave.exe",
+        "driver_path": null
+      },
+      "firefox": {
+        "path": "C:/Program Files/Mozilla Firefox/firefox.exe",
+        "process": "firefox.exe",
+        "driver_path": null
+      }
+    },
+    "tab_counts": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "repetitions": 5,
+    "seed": 71519,
+    "window_size": [
+      1600,
+      900
+    ],
+    "page_load_timeout_s": 60,
+    "gap_between_tabs_s": 2,
+    "settle_s": 10,
+    "steady_window_s": 30,
+    "sample_interval_s": 1.0,
+    "cooldown_s": 15,
+    "idle_cpu_threshold_pct": 10,
+    "max_idle_wait_s": 90,
+    "warmup_tabs": 5
+  },
+  "sites": [
+    "https://en.wikipedia.org/wiki/Web_browser",
+    "https://www.bbc.com/news",
+    "https://github.com/microsoft/vscode",
+    "https://www.youtube.com/",
+    "https://www.ikea.com/pl/en/",
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "https://www.theguardian.com/international",
+    "https://www.onet.pl/",
+    "https://www.imdb.com/chart/top/",
+    "https://www.apple.com/",
+    "https://www.cnn.com/",
+    "https://www.openstreetmap.org/",
+    "https://www.microsoft.com/en-us/",
+    "https://www.w3schools.com/",
+    "https://www.theverge.com/",
+    "https://www.twitch.tv/directory",
+    "https://www.spotify.com/",
+    "https://www.lonelyplanet.com/",
+    "https://www.nytimes.com/",
+    "https://weather.com/"
+  ]
+}
