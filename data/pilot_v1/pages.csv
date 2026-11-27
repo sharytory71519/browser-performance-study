@@ -1,0 +1,81 @@
+run_id,browser,tabs,rep,tab_index,url,final_url,title,ok,error,load_ms,dcl_ms,ttfb_ms,resources_capped250,selenium_wall_ms,attempt
+r1_firefox_20tabs,firefox,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,369,260,105,23,377.5,1
+r1_firefox_20tabs,firefox,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,745,469,215,81,747.2,1
+r1_firefox_20tabs,firefox,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1150,1127,725,99,1153.5,1
+r1_firefox_20tabs,firefox,20,1,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,921,516,137,19,1843.3,1
+r1_firefox_20tabs,firefox,20,1,5,https://www.ikea.com/pl/en/,https://www.ikea.com/pl/en/,Nie możemy znaleźć strony,1,,669,486,260,125,671.9,1
+r1_firefox_20tabs,firefox,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,269,216,98,64,271.6,1
+r1_firefox_20tabs,firefox,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,393,283,89,78,398.6,1
+r1_firefox_20tabs,firefox,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,854,246,53,139,856.9,1
+r1_firefox_20tabs,firefox,20,1,9,https://www.imdb.com/chart/top/,https://www.imdb.com/chart/top/,,1,,503,500,181,1,506.4,1
+r1_firefox_20tabs,firefox,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,847,535,253,45,850.2,1
+r1_firefox_20tabs,firefox,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,3135,707,209,83,3139.5,1
+r1_firefox_20tabs,firefox,20,1,12,https://www.openstreetmap.org/,https://www.openstreetmap.org/#map=6/52.02/19.14,OpenStreetMap,1,,672,376,118,42,675.9,1
+r1_firefox_20tabs,firefox,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2127,1578,561,195,2130.3,1
+r1_firefox_20tabs,firefox,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,669,465,255,56,671.6,1
+r1_firefox_20tabs,firefox,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,2090,376,82,199,2091.7,1
+r1_firefox_20tabs,firefox,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,577,364,93,136,580.2,1
+r1_firefox_20tabs,firefox,20,1,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,1632,944,245,103,1637.4,1
+r1_firefox_20tabs,firefox,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,5120,601,431,75,5123.6,1
+r1_firefox_20tabs,firefox,20,1,19,https://www.nytimes.com/,https://www.nytimes.com/,"The New York Times - Breaking News, US News, World News and Videos",1,,8571,7706,430,70,8575.8,1
+r1_firefox_20tabs,firefox,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,612,363,175,82,618.8,1
+r1_chrome_20tabs,chrome,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,341.09999999962747,278.80000000074506,99.40000000037253,22,366.2,1
+r1_chrome_20tabs,chrome,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,604,323.90000000037253,84.09999999962747,85,615.5,1
+r1_chrome_20tabs,chrome,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1347,1255.8999999985099,888.2999999988824,104,1392.0,1
+r1_chrome_20tabs,chrome,20,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1139.9000000003725,894.8000000007451,101.59999999962747,26,2255.9,1
+r1_chrome_20tabs,chrome,20,1,5,https://www.ikea.com/pl/en/,https://www.ikea.com/pl/en/,Nie możemy znaleźć strony,1,,738.7999999988824,482.19999999925494,251.39999999850988,125,748.4,1
+r1_chrome_20tabs,chrome,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,257.6000000014901,200.80000000074506,77.70000000111759,64,305.1,1
+r1_chrome_20tabs,chrome,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,562.4000000003725,229.60000000149012,76.80000000074506,95,580.4,1
+r1_chrome_20tabs,chrome,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,863.0999999996275,279.7000000011176,60.20000000111759,145,879.0,1
+r1_chrome_20tabs,chrome,20,1,9,https://www.imdb.com/chart/top/,https://www.imdb.com/chart/top/,,1,,377.1000000014901,377,152,1,389.2,1
+r1_chrome_20tabs,chrome,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,690.1000000014901,542,102.80000000074506,45,730.7,1
+r1_chrome_20tabs,chrome,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2893.5999999996275,870,188.80000000074506,86,2937.0,1
+r1_chrome_20tabs,chrome,20,1,12,https://www.openstreetmap.org/,https://www.openstreetmap.org/#map=6/52.02/19.14,OpenStreetMap,1,,621,342.7000000011176,120.90000000037253,43,634.4,1
+r1_chrome_20tabs,chrome,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1841.1000000014901,1264.300000000745,329.5,187,1854.2,1
+r1_chrome_20tabs,chrome,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,2116.0999999996275,1854.9000000003725,1566,56,2135.6,1
+r1_chrome_20tabs,chrome,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1783.3999999985099,564.7999999988824,78.79999999888241,203,1830.7,1
+r1_chrome_20tabs,chrome,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,645.7999999988824,522.2999999988824,72.90000000037253,137,688.6,1
+r1_chrome_20tabs,chrome,20,1,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,1954.699999999255,1708.199999999255,234.09999999962747,34,1973.4,1
+r1_chrome_20tabs,chrome,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,15448.400000000373,235.5,49.20000000111759,65,15463.9,1
+r1_chrome_20tabs,chrome,20,1,19,https://www.nytimes.com/,https://www.nytimes.com/,nytimes.com,1,,5082.300000000745,1437.300000000745,381.40000000037253,3,5120.0,1
+r1_chrome_20tabs,chrome,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,23249.5,439.3999999985099,125.59999999962747,173,23260.3,1
+r1_edge_20tabs,edge,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,319.5,268,94.90000000037253,24,340.0,1
+r1_edge_20tabs,edge,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,357.09999999962747,310.7000000011176,81.20000000111759,80,431.5,1
+r1_edge_20tabs,edge,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1196.7999999988824,1190.199999999255,725,106,1251.7,1
+r1_edge_20tabs,edge,20,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1061.9000000003725,315,116.90000000037253,24,2021.4,1
+r1_edge_20tabs,edge,20,1,5,https://www.ikea.com/pl/en/,https://www.ikea.com/pl/en/,Nie możemy znaleźć strony,1,,749.0999999996275,499.09999999962747,264.40000000037253,125,771.8,1
+r1_edge_20tabs,edge,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,279.7999999988824,220.19999999925494,78.19999999925494,62,305.8,1
+r1_edge_20tabs,edge,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,582.5999999996275,238.40000000037253,74.80000000074506,91,615.2,1
+r1_edge_20tabs,edge,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,889,300.2000000011176,84.10000000149012,145,916.7,1
+r1_edge_20tabs,edge,20,1,9,https://www.imdb.com/chart/top/,https://www.imdb.com/chart/top/,,1,,466.19999999925494,466.09999999962747,153.40000000037253,1,485.3,1
+r1_edge_20tabs,edge,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,928.8000000007451,740.3000000007451,136.09999999962747,44,947.9,1
+r1_edge_20tabs,edge,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2865,826.6999999992549,173.09999999962747,84,2902.2,1
+r1_edge_20tabs,edge,20,1,12,https://www.openstreetmap.org/,https://www.openstreetmap.org/,,1,,1375.699999999255,1375.2999999988824,1368.5,0,1452.8,1
+r1_edge_20tabs,edge,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1943.699999999255,1241.5999999996275,363.8999999985099,190,1963.0,1
+r1_edge_20tabs,edge,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,3795.699999999255,3467.9000000003725,3267.4000000003725,56,3836.9,1
+r1_edge_20tabs,edge,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1972.8999999985099,532,73.89999999850988,206,2012.6,1
+r1_edge_20tabs,edge,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,658.6999999992549,540.0999999996275,78.19999999925494,137,721.5,1
+r1_edge_20tabs,edge,20,1,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,957.1999999992549,739.7999999988824,233.40000000037253,37,980.1,1
+r1_edge_20tabs,edge,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1233.199999999255,637.4000000003725,417,67,1284.6,1
+r1_edge_20tabs,edge,20,1,19,https://www.nytimes.com/,https://www.nytimes.com/,nytimes.com,1,,928.8000000007451,175.5,133.40000000037253,2,951.4,1
+r1_edge_20tabs,edge,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,37831.29999999888,542.3999999985099,129.09999999962747,208,37862.4,1
+r1_brave_20tabs,brave,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,349.90000000037253,189.30000000074506,105,22,376.5,1
+r1_brave_20tabs,brave,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,614.9000000003725,345.40000000037253,77.59999999962747,85,645.2,1
+r1_brave_20tabs,brave,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1076.699999999255,1017.7999999988824,592.1999999992549,106,1126.8,1
+r1_brave_20tabs,brave,20,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1235.5,934.4000000003725,115,29,2195.5,1
+r1_brave_20tabs,brave,20,1,5,https://www.ikea.com/pl/en/,https://www.ikea.com/pl/en/,Nie możemy znaleźć strony,1,,769.8999999985099,520.1999999992549,307.3999999985099,125,780.3,1
+r1_brave_20tabs,brave,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,292.09999999962747,239,99.79999999888241,62,320.0,1
+r1_brave_20tabs,brave,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,606.7999999988824,259.19999999925494,85.40000000037253,90,630.7,1
+r1_brave_20tabs,brave,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1039.5999999996275,296.90000000037253,49.5,144,1054.5,1
+r1_brave_20tabs,brave,20,1,9,https://www.imdb.com/chart/top/,https://www.imdb.com/chart/top/,,1,,387.80000000074506,387.59999999962747,151.09999999962747,1,433.9,1
+r1_brave_20tabs,brave,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,897.7000000011176,728.2000000011176,256.1000000014901,45,942.7,1
+r1_brave_20tabs,brave,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2967.9000000003725,914,192.40000000037253,84,2983.3,1
+r1_brave_20tabs,brave,20,1,12,https://www.openstreetmap.org/,https://www.openstreetmap.org/#map=6/52.02/19.14,OpenStreetMap,1,,637.5,369.7000000011176,143,43,655.3,1
+r1_brave_20tabs,brave,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1640.800000000745,1137.7000000011176,235.30000000074506,186,1662.3,1
+r1_brave_20tabs,brave,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,2538.60000000149,2275.5,1959.1000000014901,56,2560.3,1
+r1_brave_20tabs,brave,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,2021.800000000745,616.8000000007451,95.59999999962747,207,2044.7,1
+r1_brave_20tabs,brave,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,671.5,548.1000000014901,86.90000000037253,137,696.0,1
+r1_brave_20tabs,brave,20,1,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,980.5999999996275,754.4000000003725,257.2999999988824,40,1023.1,1
+r1_brave_20tabs,brave,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,863.1999999992549,305,38.19999999925494,62,882.6,1
+r1_brave_20tabs,brave,20,1,19,https://www.nytimes.com/,https://www.nytimes.com/,nytimes.com,1,,821.3000000007451,196.80000000074506,138.80000000074506,2,836.8,1
+r1_brave_20tabs,brave,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,3006.0999999996275,489.69999999925494,150.09999999962747,158,3024.5,1
