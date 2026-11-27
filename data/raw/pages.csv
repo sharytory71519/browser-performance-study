@@ -1,0 +1,741 @@
+run_id,browser,tabs,rep,tab_index,url,final_url,title,ok,error,load_ms,dcl_ms,ttfb_ms,resources_capped250,selenium_wall_ms,suspect,attempt
+warmup_firefox_5tabs,firefox,5,0,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,352,247,108,23,356.5,0,1
+warmup_firefox_5tabs,firefox,5,0,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,565,306,96,81,567.5,0,1
+warmup_firefox_5tabs,firefox,5,0,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4797,921,528,139,4800.6,0,1
+warmup_firefox_5tabs,firefox,5,0,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,975,954,123,22,1984.1,0,1
+warmup_firefox_5tabs,firefox,5,0,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,753,729,70,250,757.7,0,1
+warmup_chrome_5tabs,chrome,5,0,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,327.79999999701977,262.20000000298023,98.70000000298023,25,370.8,0,1
+warmup_chrome_5tabs,chrome,5,0,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,590.5,341.20000000298023,80.10000000149012,86,618.8,0,1
+warmup_chrome_5tabs,chrome,5,0,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4777.5,905.8000000044703,521.6000000014901,130,4802.9,0,1
+warmup_chrome_5tabs,chrome,5,0,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1125.3999999985099,904.1000000014901,116.19999999552965,26,2077.8,0,1
+warmup_chrome_5tabs,chrome,5,0,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,773.8000000044703,669,60.900000005960464,250,837.6,0,1
+warmup_edge_5tabs,edge,5,0,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,325.69999999552965,264,97.5,22,359.0,0,1
+warmup_edge_5tabs,edge,5,0,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,555.7000000029802,316.1000000014901,77.39999999850988,85,591.0,0,1
+warmup_edge_5tabs,edge,5,0,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4781.5,981.1000000014901,509.30000000447035,130,4805.1,0,1
+warmup_edge_5tabs,edge,5,0,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1136.7999999970198,906.8999999985099,98.29999999701977,26,2186.4,0,1
+warmup_edge_5tabs,edge,5,0,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,791.7999999970198,689.3999999985099,65.29999999701977,250,837.3,0,1
+warmup_brave_5tabs,brave,5,0,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,368.5,289.3999999985099,104.39999999850988,22,394.5,0,1
+warmup_brave_5tabs,brave,5,0,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,647.7000000029802,371.8999999985099,84.60000000149012,84,676.3,0,1
+warmup_brave_5tabs,brave,5,0,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1079.1999999955297,1075.5,561.6999999955297,104,1146.4,0,1
+warmup_brave_5tabs,brave,5,0,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1243.5,913.7999999970198,89.79999999701977,30,2212.1,0,1
+warmup_brave_5tabs,brave,5,0,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,832.7000000029802,729.3999999985099,70.30000000447035,250,844.5,0,1
+r1_chrome_20tabs,chrome,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,331.19999999552965,268.5,98.79999999701977,22,357.5,0,1
+r1_chrome_20tabs,chrome,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,588,320.69999999552965,85.79999999701977,83,606.9,0,1
+r1_chrome_20tabs,chrome,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,985.1000000014901,981.1000000014901,509.29999999701977,104,1043.0,0,1
+r1_chrome_20tabs,chrome,20,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1122,880.3000000044703,100.20000000298023,34,2169.1,0,1
+r1_chrome_20tabs,chrome,20,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,895.2999999970198,654.1999999955297,56.399999998509884,250,907.0,0,1
+r1_chrome_20tabs,chrome,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,256.70000000298023,213.40000000596046,74.5,62,287.6,0,1
+r1_chrome_20tabs,chrome,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,622.0999999940395,355.3999999985099,79.09999999403954,91,640.6,0,1
+r1_chrome_20tabs,chrome,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1010.5,389.8999999985099,164.79999999701977,144,1026.6,0,1
+r1_chrome_20tabs,chrome,20,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,290.5,267.79999999701977,72.70000000298023,20,304.8,0,1
+r1_chrome_20tabs,chrome,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,481.3999999985099,393.19999999552965,60.100000001490116,44,493.9,0,1
+r1_chrome_20tabs,chrome,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2873.60000000149,845.3999999985099,169.60000000149012,88,2921.0,0,1
+r1_chrome_20tabs,chrome,20,1,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,536.2999999970198,438.8999999985099,62.600000001490116,49,549.3,0,1
+r1_chrome_20tabs,chrome,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2492.2999999970198,1969,250.19999999552965,193,2508.9,0,1
+r1_chrome_20tabs,chrome,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,1123.2999999970198,866.7000000029802,648.3999999985099,56,1141.4,0,1
+r1_chrome_20tabs,chrome,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1787.5999999940395,503.3999999985099,76.5,205,1893.5,0,1
+r1_chrome_20tabs,chrome,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,661.8000000044703,539.5,83.89999999850988,137,682.6,0,1
+r1_chrome_20tabs,chrome,20,1,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1764.5999999940395,705.7999999970198,207.89999999850988,139,1789.4,0,1
+r1_chrome_20tabs,chrome,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,886.5,293.20000000298023,55.5,65,932.2,0,1
+r1_chrome_20tabs,chrome,20,1,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,840.2999999970198,472.79999999701977,44,89,878.8,0,1
+r1_chrome_20tabs,chrome,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,3437.5,474.6000000014901,161.70000000298023,178,3454.4,0,1
+r1_edge_1tabs,edge,1,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,343,281.5,89.89999999850988,22,381.5,0,1
+r1_firefox_5tabs,firefox,5,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,356,247,105,23,362.1,0,1
+r1_firefox_5tabs,firefox,5,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,558,329,79,80,561.5,0,1
+r1_firefox_5tabs,firefox,5,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,995,983,583,99,999.1,0,1
+r1_firefox_5tabs,firefox,5,1,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,961,935,131,22,1958.3,0,1
+r1_firefox_5tabs,firefox,5,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,685,630,69,250,687.7,0,1
+r1_edge_20tabs,edge,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,325.3999999985099,266.59999999403954,94.29999999701977,22,433.3,0,1
+r1_edge_20tabs,edge,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,553.6999999955297,338.6000000014901,78.89999999850988,86,587.0,0,1
+r1_edge_20tabs,edge,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,946.1000000014901,893.3999999985099,513,106,1002.6,0,1
+r1_edge_20tabs,edge,20,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1160.6000000014901,927.2999999970198,120.39999999850988,32,2130.3,0,1
+r1_edge_20tabs,edge,20,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,805.7000000029802,585.6000000014901,58,250,837.6,0,1
+r1_edge_20tabs,edge,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,240.69999999552965,231.69999999552965,78.29999999701977,62,271.2,0,1
+r1_edge_20tabs,edge,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,588.8000000044703,324.3999999985099,76.10000000149012,91,614.4,0,1
+r1_edge_20tabs,edge,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,875.8999999985099,284.59999999403954,51.599999994039536,148,896.6,0,1
+r1_edge_20tabs,edge,20,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,257.79999999701977,235,78.39999999850988,19,281.9,0,1
+r1_edge_20tabs,edge,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,464.1000000014901,370.1000000014901,60.5,44,483.4,0,1
+r1_edge_20tabs,edge,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2831.60000000149,818.1000000014901,163.39999999850988,87,2869.7,0,1
+r1_edge_20tabs,edge,20,1,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,532.5999999940395,447,129.5,49,561.7,0,1
+r1_edge_20tabs,edge,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1623.8999999985099,993,106.89999999850988,188,1649.6,0,1
+r1_edge_20tabs,edge,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,3537.7000000029802,3276.5,3063.2000000029802,57,3590.9,0,1
+r1_edge_20tabs,edge,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1865,534,81.20000000298023,206,1939.2,0,1
+r1_edge_20tabs,edge,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,All Categories - Twitch,1,,1609.3999999985099,433.79999999701977,78,128,1634.5,0,1
+r1_edge_20tabs,edge,20,1,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,1551.3999999985099,722.5,226.69999999552965,110,1576.5,0,1
+r1_edge_20tabs,edge,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1276,649.5,402.3999999985099,64,1307.1,0,1
+r1_edge_20tabs,edge,20,1,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,821.8999999985099,437.6000000014901,35.399999998509884,84,845.6,0,1
+r1_edge_20tabs,edge,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,2381.39999999851,457.5,123.5,166,2436.1,0,1
+r1_chrome_1tabs,chrome,1,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,341.90000000596046,283.70000000298023,99,21,367.5,0,1
+r1_brave_20tabs,brave,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,345.79999999701977,293.70000000298023,107.60000000149012,24,353.5,0,1
+r1_brave_20tabs,brave,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,772.6000000014901,501.5,195.5,85,787.9,0,1
+r1_brave_20tabs,brave,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1094.5,1090,591.7999999970198,104,1145.5,0,1
+r1_brave_20tabs,brave,20,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1241.5,905.5,86.70000000298023,26,2209.6,0,1
+r1_brave_20tabs,brave,20,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,789,699.5999999940395,60.19999999552965,250,814.3,0,1
+r1_brave_20tabs,brave,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,273.29999999701977,266.69999999552965,82.89999999850988,57,297.5,0,1
+r1_brave_20tabs,brave,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,671.8999999985099,391.59999999403954,84.29999999701977,91,689.0,0,1
+r1_brave_20tabs,brave,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1045.7000000029802,322,52.20000000298023,145,1065.6,0,1
+r1_brave_20tabs,brave,20,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,321.19999999552965,299.5,94.29999999701977,19,339.0,0,1
+r1_brave_20tabs,brave,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,571.3000000044703,445.80000000447035,101.89999999850988,44,585.3,0,1
+r1_brave_20tabs,brave,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2822.2999999970198,897.3999999985099,166,87,2839.2,0,1
+r1_brave_20tabs,brave,20,1,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,557.2999999970198,461.69999999552965,74.59999999403954,49,572.5,0,1
+r1_brave_20tabs,brave,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1411.9000000059605,915.8000000044703,146.80000000447035,192,1426.8,0,1
+r1_brave_20tabs,brave,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,777.4000000059605,522.1000000014901,262.70000000298023,56,797.9,0,1
+r1_brave_20tabs,brave,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1943.3999999985099,609.6999999955297,80.39999999850988,204,1974.5,0,1
+r1_brave_20tabs,brave,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,713.3000000044703,477.70000000298023,82.10000000149012,137,737.9,0,1
+r1_brave_20tabs,brave,20,1,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1565.0999999940395,715.7999999970198,212.19999999552965,123,1601.3,0,1
+r1_brave_20tabs,brave,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,859.3999999985099,320.1000000014901,56.5,64,878.0,0,1
+r1_brave_20tabs,brave,20,1,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,892.8999999985099,271.5,41.399999998509884,86,909.8,0,1
+r1_brave_20tabs,brave,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,3128.7000000029802,508.30000000447035,161.80000000447035,165,3148.4,0,1
+r1_firefox_10tabs,firefox,10,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,350,244,101,24,412.0,0,1
+r1_firefox_10tabs,firefox,10,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,548,325,80,79,550.9,0,1
+r1_firefox_10tabs,firefox,10,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4754,883,486,141,4757.2,0,1
+r1_firefox_10tabs,firefox,10,1,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,922,513,139,19,1723.2,0,1
+r1_firefox_10tabs,firefox,10,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,769,732,67,250,774.2,0,1
+r1_firefox_10tabs,firefox,10,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,299,251,78,64,303.0,0,1
+r1_firefox_10tabs,firefox,10,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,407,319,83,74,412.7,0,1
+r1_firefox_10tabs,firefox,10,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,951,302,56,141,953.7,0,1
+r1_firefox_10tabs,firefox,10,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,278,265,86,19,283.4,0,1
+r1_firefox_10tabs,firefox,10,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,544,283,59,44,548.5,0,1
+r1_edge_10tabs,edge,10,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,313.8999999985099,250.39999999850988,92.09999999403954,22,355.8,0,1
+r1_edge_10tabs,edge,10,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,558.3999999985099,339.19999999552965,78.09999999403954,84,577.9,0,1
+r1_edge_10tabs,edge,10,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4764.30000000447,972.8999999985099,502.3999999985099,130,4788.1,0,1
+r1_edge_10tabs,edge,10,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1140.1999999955297,903.2999999970198,124.10000000149012,26,2210.2,0,1
+r1_edge_10tabs,edge,10,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,848.8000000044703,730.5,65.89999999850988,250,891.4,0,1
+r1_edge_10tabs,edge,10,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,247.89999999850988,241.10000000149012,76.5,39,272.4,0,1
+r1_edge_10tabs,edge,10,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,597.8999999985099,321.20000000298023,74.20000000298023,91,619.8,0,1
+r1_edge_10tabs,edge,10,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,961.5999999940395,241.69999999552965,49,150,984.3,0,1
+r1_edge_10tabs,edge,10,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,265.69999999552965,240.10000000149012,75.5,20,290.2,0,1
+r1_edge_10tabs,edge,10,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,469.70000000298023,378.30000000447035,62.400000005960464,45,514.9,0,1
+r1_firefox_1tabs,firefox,1,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,358,248,104,24,364.6,0,1
+r1_edge_5tabs,edge,5,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,415.19999999552965,160.5,82.39999999850988,22,454.5,0,1
+r1_edge_5tabs,edge,5,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,555.2999999970198,304.59999999403954,70.69999999552965,84,572.7,0,1
+r1_edge_5tabs,edge,5,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1030.0999999940395,975.5,578.7999999970198,106,1096.1,0,1
+r1_edge_5tabs,edge,5,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1114.3999999985099,889.8999999985099,106.70000000298023,23,2084.7,0,1
+r1_edge_5tabs,edge,5,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,847,727.3000000044703,67.20000000298023,250,879.7,0,1
+r1_brave_10tabs,brave,10,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,345.29999999701977,283.79999999701977,101.69999999552965,22,369.9,0,1
+r1_brave_10tabs,brave,10,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,625.7999999970198,353,78.10000000149012,84,638.6,0,1
+r1_brave_10tabs,brave,10,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1064.1000000014901,1060.1000000014901,606.6000000014901,106,1117.2,0,1
+r1_brave_10tabs,brave,10,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1117,890.5,93.30000000447035,26,2090.8,0,1
+r1_brave_10tabs,brave,10,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,1184,1014.7999999970198,71.89999999850988,250,1207.7,0,1
+r1_brave_10tabs,brave,10,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,276.69999999552965,224.19999999552965,82.09999999403954,62,314.3,0,1
+r1_brave_10tabs,brave,10,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,599.8000000044703,254.89999999850988,83.10000000149012,93,625.9,0,1
+r1_brave_10tabs,brave,10,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1036.7000000029802,321,51.100000001490116,144,1059.1,0,1
+r1_brave_10tabs,brave,10,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,300.80000000447035,283.30000000447035,82.39999999850988,19,320.1,0,1
+r1_brave_10tabs,brave,10,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,536.2999999970198,450.8999999985099,63.19999999552965,44,553.1,0,1
+r1_brave_1tabs,brave,1,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,338.20000000298023,277.5,102.80000000447035,22,365.0,0,1
+r1_chrome_5tabs,chrome,5,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,339.80000000447035,273.1000000014901,99,22,367.5,0,1
+r1_chrome_5tabs,chrome,5,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,382.5,306,79.69999999552965,80,482.1,0,1
+r1_chrome_5tabs,chrome,5,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4756.29999999702,879.1999999955297,486.8999999985099,130,4772.7,0,1
+r1_chrome_5tabs,chrome,5,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1342.2000000029802,936.8000000044703,92.20000000298023,31,2287.6,0,1
+r1_chrome_5tabs,chrome,5,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,762.5,640.2999999970198,56.19999999552965,250,820.5,0,1
+r1_firefox_20tabs,firefox,20,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,366,258,109,23,370.1,0,1
+r1_firefox_20tabs,firefox,20,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,329,310,79,71,332.8,0,1
+r1_firefox_20tabs,firefox,20,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,983,959,573,99,986.5,0,1
+r1_firefox_20tabs,firefox,20,1,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,907,889,128,18,1876.0,0,1
+r1_firefox_20tabs,firefox,20,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,700,658,63,250,703.3,0,1
+r1_firefox_20tabs,firefox,20,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,280,230,94,64,283.3,0,1
+r1_firefox_20tabs,firefox,20,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,384,285,76,81,388.3,0,1
+r1_firefox_20tabs,firefox,20,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,853,250,55,140,858.0,0,1
+r1_firefox_20tabs,firefox,20,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,227,207,80,19,232.8,0,1
+r1_firefox_20tabs,firefox,20,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,558,235,52,47,594.6,0,1
+r1_firefox_20tabs,firefox,20,1,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,4405,661,166,104,4408.8,0,1
+r1_firefox_20tabs,firefox,20,1,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,435,350,69,69,476.2,0,1
+r1_firefox_20tabs,firefox,20,1,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1360,905,118,191,1363.0,0,1
+r1_firefox_20tabs,firefox,20,1,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,891,663,498,59,894.4,0,1
+r1_firefox_20tabs,firefox,20,1,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1667,385,85,189,1669.3,0,1
+r1_firefox_20tabs,firefox,20,1,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,697,488,78,136,699.1,0,1
+r1_firefox_20tabs,firefox,20,1,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,1460,932,212,98,1539.7,0,1
+r1_firefox_20tabs,firefox,20,1,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,2166,508,363,73,2171.5,0,1
+r1_firefox_20tabs,firefox,20,1,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,873,226,52,86,877.4,0,1
+r1_firefox_20tabs,firefox,20,1,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,684,356,232,82,687.3,0,1
+r1_chrome_10tabs,chrome,10,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,895.3000000044703,859.3000000044703,340.20000000298023,37,910.4,0,1
+r1_chrome_10tabs,chrome,10,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,580.1000000014901,361.5,80.89999999850988,85,590.5,0,1
+r1_chrome_10tabs,chrome,10,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4785.30000000447,914.5,522.6000000014901,130,4804.1,0,1
+r1_chrome_10tabs,chrome,10,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1144.6000000014901,893.3999999985099,115.39999999850988,30,2206.4,0,1
+r1_chrome_10tabs,chrome,10,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,810.3999999985099,713.6000000014901,74.20000000298023,250,841.3,0,1
+r1_chrome_10tabs,chrome,10,1,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,260.6000000014901,214.5,73.30000000447035,62,289.4,0,1
+r1_chrome_10tabs,chrome,10,1,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,561.3999999985099,228.29999999701977,78,95,584.0,0,1
+r1_chrome_10tabs,chrome,10,1,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,864.1000000014901,258.90000000596046,48.20000000298023,152,881.0,0,1
+r1_chrome_10tabs,chrome,10,1,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,260.30000000447035,239.89999999850988,76,19,272.4,0,1
+r1_chrome_10tabs,chrome,10,1,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,518.1000000014901,372.5,42.5,44,528.8,0,1
+r1_brave_5tabs,brave,5,1,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,364.19999999552965,286.8999999985099,107.89999999850988,22,389.9,0,1
+r1_brave_5tabs,brave,5,1,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,394.1000000014901,351.70000000298023,83.80000000447035,80,428.6,0,1
+r1_brave_5tabs,brave,5,1,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1057.7999999970198,1053.2000000029802,558.1000000014901,104,1130.7,0,1
+r1_brave_5tabs,brave,5,1,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1239.7999999970198,906,100.19999999552965,23,2203.5,0,1
+r1_brave_5tabs,brave,5,1,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,815.9000000059605,715.8000000044703,66.30000000447035,250,833.2,0,1
+r2_chrome_1tabs,chrome,1,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,338.5,169.19999999552965,99.5,22,364.2,0,1
+r2_edge_1tabs,edge,1,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,310.5,248.70000000298023,88.30000000447035,22,343.9,0,1
+r2_chrome_20tabs,chrome,20,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,333.19999999552965,266.3999999985099,99.79999999701977,25,375.7,0,1
+r2_chrome_20tabs,chrome,20,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,582.5,335.79999999701977,80,84,610.3,0,1
+r2_chrome_20tabs,chrome,20,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4803.69999999553,926.1999999955297,531.5,130,4822.3,0,1
+r2_chrome_20tabs,chrome,20,2,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1110.1999999955297,886.7999999970198,109.89999999850988,26,2057.3,0,1
+r2_chrome_20tabs,chrome,20,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,767.3999999985099,645.7999999970198,67.89999999850988,250,796.6,0,1
+r2_chrome_20tabs,chrome,20,2,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,260.8999999985099,218.10000000149012,77.29999999701977,62,281.8,0,1
+r2_chrome_20tabs,chrome,20,2,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,587.4000000059605,235,76.90000000596046,95,634.5,0,1
+r2_chrome_20tabs,chrome,20,2,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,869.5,273.19999999552965,47.69999999552965,149,885.9,0,1
+r2_chrome_20tabs,chrome,20,2,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,300.29999999701977,278.59999999403954,75.5,20,387.5,0,1
+r2_chrome_20tabs,chrome,20,2,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,553.3999999985099,375.69999999552965,98.79999999701977,44,565.6,0,1
+r2_chrome_20tabs,chrome,20,2,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2725.3000000044703,816.7000000029802,157.30000000447035,86,2811.3,0,1
+r2_chrome_20tabs,chrome,20,2,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,506.8999999985099,417.3999999985099,55.100000001490116,50,549.8,0,1
+r2_chrome_20tabs,chrome,20,2,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2595.1999999955297,2058.6999999955297,260.19999999552965,202,2640.4,0,1
+r2_chrome_20tabs,chrome,20,2,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,2533.10000000149,2340.60000000149,2066.10000000149,56,2547.1,0,1
+r2_chrome_20tabs,chrome,20,2,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1986.1000000014901,528.6000000014901,73.29999999701977,208,2003.1,0,1
+r2_chrome_20tabs,chrome,20,2,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,659.7999999970198,545.1000000014901,73.20000000298023,137,684.0,0,1
+r2_chrome_20tabs,chrome,20,2,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1737.8000000044703,702.9000000059605,206,140,1760.8,0,1
+r2_chrome_20tabs,chrome,20,2,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1104,230.5,31.399999998509884,66,1132.4,0,1
+r2_chrome_20tabs,chrome,20,2,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,827,448.5,39.899999998509884,85,844.5,0,1
+r2_chrome_20tabs,chrome,20,2,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,2407.0999999940395,456.29999999701977,142.89999999850988,159,2423.0,0,1
+r2_firefox_5tabs,firefox,5,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,377,263,110,24,381.6,0,1
+r2_firefox_5tabs,firefox,5,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,335,303,82,71,339.5,0,1
+r2_firefox_5tabs,firefox,5,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4774,895,504,145,4776.9,0,1
+r2_firefox_5tabs,firefox,5,2,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,931,904,112,16,1889.7,0,1
+r2_firefox_5tabs,firefox,5,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,705,679,69,250,710.9,0,1
+r2_brave_1tabs,brave,1,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,344.79999999701977,185.69999999552965,104.89999999850988,22,372.0,0,1
+r2_firefox_20tabs,firefox,20,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,338,238,103,23,386.2,0,1
+r2_firefox_20tabs,firefox,20,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,531,296,82,82,566.1,0,1
+r2_firefox_20tabs,firefox,20,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4848,943,551,146,4852.7,0,1
+r2_firefox_20tabs,firefox,20,2,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,934,908,119,17,1901.7,0,1
+r2_firefox_20tabs,firefox,20,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,677,652,62,250,682.6,0,1
+r2_firefox_20tabs,firefox,20,2,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,255,209,78,64,258.5,0,1
+r2_firefox_20tabs,firefox,20,2,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,415,269,79,88,417.7,0,1
+r2_firefox_20tabs,firefox,20,2,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,853,238,54,145,854.9,0,1
+r2_firefox_20tabs,firefox,20,2,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,246,213,74,21,253.6,0,1
+r2_firefox_20tabs,firefox,20,2,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,585,278,60,45,589.2,0,1
+r2_firefox_20tabs,firefox,20,2,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,3084,657,158,88,3087.5,0,1
+r2_firefox_20tabs,firefox,20,2,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,449,374,78,54,453.7,0,1
+r2_firefox_20tabs,firefox,20,2,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1272,810,73,197,1297.8,0,1
+r2_firefox_20tabs,firefox,20,2,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,3312,3076,2920,59,3315.8,0,1
+r2_firefox_20tabs,firefox,20,2,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1759,428,82,196,1761.0,0,1
+r2_firefox_20tabs,firefox,20,2,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,550,345,76,136,553.3,0,1
+r2_firefox_20tabs,firefox,20,2,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,1366,852,219,101,1406.9,0,1
+r2_firefox_20tabs,firefox,20,2,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1712,172,43,74,1745.9,0,1
+r2_firefox_20tabs,firefox,20,2,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,854,225,46,89,881.7,0,1
+r2_firefox_20tabs,firefox,20,2,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,625,254,117,82,628.9,0,1
+r2_edge_10tabs,edge,10,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,366.5,302.6000000014901,83,22,403.6,0,1
+r2_edge_10tabs,edge,10,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,552.8999999985099,308.80000000447035,76.60000000149012,84,573.6,0,1
+r2_edge_10tabs,edge,10,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4736,919.8999999985099,465.20000000298023,130,4759.3,0,1
+r2_edge_10tabs,edge,10,2,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1094.5,872.6000000014901,80.60000000149012,27,2042.8,0,1
+r2_edge_10tabs,edge,10,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,1186.6000000014901,1069.6000000014901,108.70000000298023,250,1254.4,0,1
+r2_edge_10tabs,edge,10,2,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,264.6000000014901,209.60000000149012,75.5,62,295.9,0,1
+r2_edge_10tabs,edge,10,2,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,575.7000000029802,305.8999999985099,75,91,601.1,0,1
+r2_edge_10tabs,edge,10,2,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,882.5,262.6000000014901,42.70000000298023,152,906.1,0,1
+r2_edge_10tabs,edge,10,2,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,240.5,224.89999999850988,73.39999999850988,23,268.3,0,1
+r2_edge_10tabs,edge,10,2,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,543.1000000014901,411.79999999701977,94,44,562.4,0,1
+r2_brave_10tabs,brave,10,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,364.20000000298023,283.1000000014901,106.10000000149012,22,391.8,0,1
+r2_brave_10tabs,brave,10,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,625.6999999955297,353.59999999403954,84.5,83,638.4,0,1
+r2_brave_10tabs,brave,10,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1100.5,1031.8000000044703,629,106,1156.8,0,1
+r2_brave_10tabs,brave,10,2,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1314.6000000014901,913.6000000014901,99.10000000149012,27,2321.6,0,1
+r2_brave_10tabs,brave,10,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,1193,1069.4000000059605,79.40000000596046,250,1239.9,0,1
+r2_brave_10tabs,brave,10,2,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,269.70000000298023,263,80.80000000447035,58,294.7,0,1
+r2_brave_10tabs,brave,10,2,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,602.2999999970198,251.89999999850988,78.69999999552965,94,662.3,0,1
+r2_brave_10tabs,brave,10,2,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1049.2999999970198,305.59999999403954,52.79999999701977,150,1068.2,0,1
+r2_brave_10tabs,brave,10,2,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,292.80000000447035,289.8999999985099,76.80000000447035,20,313.9,0,1
+r2_brave_10tabs,brave,10,2,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,505.79999999701977,437.8999999985099,46.79999999701977,45,554.5,0,1
+r2_brave_5tabs,brave,5,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,351.69999999552965,283,106.89999999850988,22,378.3,0,1
+r2_brave_5tabs,brave,5,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,626.8999999985099,349.8999999985099,83.60000000149012,85,661.3,0,1
+r2_brave_5tabs,brave,5,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4815.79999999702,934.1000000014901,523.7999999970198,130,4835.6,0,1
+r2_brave_5tabs,brave,5,2,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1121.6000000014901,890.1000000014901,78.89999999850988,33,2198.1,0,1
+r2_brave_5tabs,brave,5,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,838.5,732.4000000059605,65.20000000298023,250,857.7,0,1
+r2_firefox_10tabs,firefox,10,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,347,237,105,24,403.1,0,1
+r2_firefox_10tabs,firefox,10,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,532,311,75,81,542.3,0,1
+r2_firefox_10tabs,firefox,10,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4798,912,525,146,4805.9,0,1
+r2_firefox_10tabs,firefox,10,2,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,922,900,102,21,1909.6,0,1
+r2_firefox_10tabs,firefox,10,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,970,930,102,250,973.1,0,1
+r2_firefox_10tabs,firefox,10,2,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,268,221,79,64,270.9,0,1
+r2_firefox_10tabs,firefox,10,2,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,362,270,85,77,365.7,0,1
+r2_firefox_10tabs,firefox,10,2,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,771,255,51,143,776.4,0,1
+r2_firefox_10tabs,firefox,10,2,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,235,217,80,19,241.0,0,1
+r2_firefox_10tabs,firefox,10,2,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,588,295,55,44,590.3,0,1
+r2_brave_20tabs,brave,20,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,351.30000000447035,282.70000000298023,106.90000000596046,22,378.6,0,1
+r2_brave_20tabs,brave,20,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,646.2999999970198,405.79999999701977,90.39999999850988,84,672.2,0,1
+r2_brave_20tabs,brave,20,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4769,1016.7000000029802,506.1000000014901,130,4788.5,0,1
+r2_brave_20tabs,brave,20,2,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1137,902.2999999970198,107.60000000149012,31,2203.7,0,1
+r2_brave_20tabs,brave,20,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,807.6999999955297,711.2999999970198,61.899999998509884,250,824.2,0,1
+r2_brave_20tabs,brave,20,2,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,267.80000000447035,261.30000000447035,81.80000000447035,62,293.1,0,1
+r2_brave_20tabs,brave,20,2,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,599.0999999940395,244.89999999850988,80.79999999701977,93,622.5,0,1
+r2_brave_20tabs,brave,20,2,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1042.6999999955297,295.19999999552965,56.19999999552965,152,1057.4,0,1
+r2_brave_20tabs,brave,20,2,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,297.79999999701977,280.29999999701977,81.20000000298023,20,316.2,0,1
+r2_brave_20tabs,brave,20,2,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,565.1999999955297,442,54,44,577.9,0,1
+r2_brave_20tabs,brave,20,2,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2860.60000000149,881.9000000059605,170,89,2903.1,0,1
+r2_brave_20tabs,brave,20,2,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,538.8999999985099,444.79999999701977,66.29999999701977,49,547.8,0,1
+r2_brave_20tabs,brave,20,2,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1309.6999999955297,836.0999999940395,88.59999999403954,185,1358.8,0,1
+r2_brave_20tabs,brave,20,2,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,818.1999999955297,556.1000000014901,314.79999999701977,59,874.7,0,1
+r2_brave_20tabs,brave,20,2,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,2030,593.7000000029802,79.80000000447035,208,2075.8,0,1
+r2_brave_20tabs,brave,20,2,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,670,540,86.79999999701977,137,694.2,0,1
+r2_brave_20tabs,brave,20,2,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1705.3999999985099,717.3999999985099,213.30000000447035,141,1741.2,0,1
+r2_brave_20tabs,brave,20,2,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1302.7999999970198,632.8999999985099,399,67,1355.6,0,1
+r2_brave_20tabs,brave,20,2,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,895.8000000044703,277,42.70000000298023,89,940.5,0,1
+r2_brave_20tabs,brave,20,2,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,3052.5,448.8999999985099,108.20000000298023,158,3096.8,0,1
+r2_firefox_1tabs,firefox,1,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,352,249,108,24,357.3,0,1
+r2_edge_5tabs,edge,5,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,316.40000000596046,268.6000000014901,88.5,22,348.8,0,1
+r2_edge_5tabs,edge,5,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,558.3999999985099,338.09999999403954,79.09999999403954,85,575.9,0,1
+r2_edge_5tabs,edge,5,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4772.89999999851,972.3999999985099,513,130,4797.5,0,1
+r2_edge_5tabs,edge,5,2,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1132.6999999955297,907.8999999985099,105.69999999552965,28,2211.0,0,1
+r2_edge_5tabs,edge,5,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,1015.1000000014901,911,73.70000000298023,250,1049.1,0,1
+r2_chrome_10tabs,chrome,10,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,337.6000000014901,173.5,99.20000000298023,22,363.6,0,1
+r2_chrome_10tabs,chrome,10,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,592.7999999970198,316.1000000014901,72.60000000149012,83,603.3,0,1
+r2_chrome_10tabs,chrome,10,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,957.6000000014901,899.8999999985099,509.20000000298023,106,1005.6,0,1
+r2_chrome_10tabs,chrome,10,2,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1130.3999999985099,904.8999999985099,111,35,2125.5,0,1
+r2_chrome_10tabs,chrome,10,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,775.2999999970198,659.3999999985099,70.10000000149012,250,804.9,0,1
+r2_chrome_10tabs,chrome,10,2,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,273.30000000447035,215.30000000447035,84.70000000298023,62,290.7,0,1
+r2_chrome_10tabs,chrome,10,2,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,599.8999999985099,336.1000000014901,78.69999999552965,91,614.0,0,1
+r2_chrome_10tabs,chrome,10,2,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1051.1000000014901,277.5,49.70000000298023,155,1062.3,0,1
+r2_chrome_10tabs,chrome,10,2,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,274.8999999985099,254,76.5,19,285.2,0,1
+r2_chrome_10tabs,chrome,10,2,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,517.1999999955297,372.69999999552965,53.5,44,529.4,0,1
+r2_chrome_5tabs,chrome,5,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,335.69999999552965,272,102,22,361.7,0,1
+r2_chrome_5tabs,chrome,5,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,615.6000000014901,367,77,84,643.0,0,1
+r2_chrome_5tabs,chrome,5,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4793.60000000149,1004.5,528,133,4847.9,0,1
+r2_chrome_5tabs,chrome,5,2,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1124.6000000014901,899.6000000014901,109.80000000447035,28,2078.5,0,1
+r2_chrome_5tabs,chrome,5,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,761.7000000029802,663,61.399999998509884,250,803.6,0,1
+r2_edge_20tabs,edge,20,2,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,316.29999999701977,255.39999999850988,92.60000000149012,22,350.9,0,1
+r2_edge_20tabs,edge,20,2,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,553.2999999970198,343.79999999701977,74.79999999701977,85,572.1,0,1
+r2_edge_20tabs,edge,20,2,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4748.29999999702,935.2999999970198,478,130,4771.6,0,1
+r2_edge_20tabs,edge,20,2,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1140.1000000014901,897.9000000059605,117.60000000149012,25,2228.6,0,1
+r2_edge_20tabs,edge,20,2,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,867.3999999985099,700.6999999955297,58.600000001490116,250,904.3,0,1
+r2_edge_20tabs,edge,20,2,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,277.09999999403954,210.5,76.59999999403954,62,303.1,0,1
+r2_edge_20tabs,edge,20,2,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,577.3999999985099,255.19999999552965,91.19999999552965,92,609.5,0,1
+r2_edge_20tabs,edge,20,2,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1007.6000000014901,215.89999999850988,50.399999998509884,156,1024.7,0,1
+r2_edge_20tabs,edge,20,2,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,267.70000000298023,241.20000000298023,75.30000000447035,20,291.2,0,1
+r2_edge_20tabs,edge,20,2,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,452,365,52.599999994039536,44,475.1,0,1
+r2_edge_20tabs,edge,20,2,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2731.89999999851,828.6000000014901,172.79999999701977,88,2805.8,0,1
+r2_edge_20tabs,edge,20,2,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,478.5,386.30000000447035,54.70000000298023,50,504.1,0,1
+r2_edge_20tabs,edge,20,2,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2033.2000000029802,1380.7000000029802,303.3999999985099,192,2055.7,0,1
+r2_edge_20tabs,edge,20,2,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,750.1999999955297,487.3999999985099,283.19999999552965,56,774.5,0,1
+r2_edge_20tabs,edge,20,2,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1857.8999999985099,514.7000000029802,78.10000000149012,206,1918.6,0,1
+r2_edge_20tabs,edge,20,2,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,All Categories - Twitch,1,,1627.9000000059605,519,71.60000000149012,131,1662.9,0,1
+r2_edge_20tabs,edge,20,2,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1756.4000000059605,728.5,215.70000000298023,142,1822.9,0,1
+r2_edge_20tabs,edge,20,2,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1517.5,734.7000000029802,505.8999999985099,65,1543.5,0,1
+r2_edge_20tabs,edge,20,2,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,817.3999999985099,446.29999999701977,39.29999999701977,85,843.1,0,1
+r2_edge_20tabs,edge,20,2,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,2272.39999999851,417.29999999701977,108.5,156,2319.5,0,1
+r3_firefox_20tabs,firefox,20,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,356,248,107,23,415.8,0,1
+r3_firefox_20tabs,firefox,20,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,306,280,75,71,309.7,0,1
+r3_firefox_20tabs,firefox,20,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,923,898,511,99,925.8,0,1
+r3_firefox_20tabs,firefox,20,3,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,916,892,104,17,1912.7,0,1
+r3_firefox_20tabs,firefox,20,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,684,627,63,250,686.8,0,1
+r3_firefox_20tabs,firefox,20,3,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,271,222,82,64,274.5,0,1
+r3_firefox_20tabs,firefox,20,3,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,373,286,80,76,376.6,0,1
+r3_firefox_20tabs,firefox,20,3,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,815,243,51,143,819.0,0,1
+r3_firefox_20tabs,firefox,20,3,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,246,207,80,21,250.5,0,1
+r3_firefox_20tabs,firefox,20,3,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,529,240,60,45,564.5,0,1
+r3_firefox_20tabs,firefox,20,3,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,3115,637,159,88,3117.5,0,1
+r3_firefox_20tabs,firefox,20,3,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,464,387,86,54,467.2,0,1
+r3_firefox_20tabs,firefox,20,3,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1358,859,94,191,1361.3,0,1
+r3_firefox_20tabs,firefox,20,3,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,1990,1758,1595,59,2002.5,0,1
+r3_firefox_20tabs,firefox,20,3,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1582,440,84,191,1586.3,0,1
+r3_firefox_20tabs,firefox,20,3,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,572,358,81,136,574.1,0,1
+r3_firefox_20tabs,firefox,20,3,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,1453,920,217,98,1456.7,0,1
+r3_firefox_20tabs,firefox,20,3,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,2597,697,544,75,2675.5,0,1
+r3_firefox_20tabs,firefox,20,3,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,905,244,58,93,907.9,0,1
+r3_firefox_20tabs,firefox,20,3,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,664,447,236,79,666.5,0,1
+r3_brave_20tabs,brave,20,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,373.6000000014901,196.90000000596046,106,22,401.5,0,1
+r3_brave_20tabs,brave,20,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,634.8000000044703,391.30000000447035,83,84,646.4,0,1
+r3_brave_20tabs,brave,20,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4785.29999999702,919.1000000014901,506.1000000014901,130,4805.2,0,1
+r3_brave_20tabs,brave,20,3,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1141.7999999970198,908.8999999985099,105.5,30,2100.5,0,1
+r3_brave_20tabs,brave,20,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,827.5,736.8000000044703,71.40000000596046,250,846.6,0,1
+r3_brave_20tabs,brave,20,3,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,271,264.80000000447035,80.70000000298023,46,292.8,0,1
+r3_brave_20tabs,brave,20,3,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,651.1000000014901,375.6000000014901,80.10000000149012,92,676.0,0,1
+r3_brave_20tabs,brave,20,3,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1204.7999999970198,331.09999999403954,53.899999998509884,155,1220.9,0,1
+r3_brave_20tabs,brave,20,3,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,300.79999999701977,282.1000000014901,84.60000000149012,19,318.5,0,1
+r3_brave_20tabs,brave,20,3,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,551.7999999970198,454.19999999552965,59.600000001490116,44,564.2,0,1
+r3_brave_20tabs,brave,20,3,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2881.5999999940395,883.6999999955297,166.69999999552965,88,2899.3,0,1
+r3_brave_20tabs,brave,20,3,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,556.6000000014901,465.29999999701977,77.39999999850988,49,570.5,0,1
+r3_brave_20tabs,brave,20,3,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2119.5999999940395,1328.6999999955297,123.39999999850988,195,2168.9,0,1
+r3_brave_20tabs,brave,20,3,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,685,434.1000000014901,196.79999999701977,56,707.0,0,1
+r3_brave_20tabs,brave,20,3,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1899.7000000029802,585.9000000059605,81.20000000298023,206,1927.3,0,1
+r3_brave_20tabs,brave,20,3,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,677.6999999955297,556.5,75.10000000149012,137,701.5,0,1
+r3_brave_20tabs,brave,20,3,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1585.2000000029802,724.3999999985099,216.20000000298023,140,1655.7,0,1
+r3_brave_20tabs,brave,20,3,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1056.2999999970198,319.69999999552965,35.899999998509884,65,1074.2,0,1
+r3_brave_20tabs,brave,20,3,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,906.8000000044703,283.90000000596046,41.20000000298023,86,928.4,0,1
+r3_brave_20tabs,brave,20,3,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,3382,562.5,217.39999999850988,157,3400.4,0,1
+r3_edge_20tabs,edge,20,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,325.5,266.19999999552965,104.69999999552965,22,463.5,0,1
+r3_edge_20tabs,edge,20,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,679,446.20000000298023,189.5,85,777.9,0,1
+r3_edge_20tabs,edge,20,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1027.3999999985099,1019.3999999985099,513.6000000014901,104,1067.5,0,1
+r3_edge_20tabs,edge,20,3,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1131.6999999955297,901.7999999970198,100,25,2202.3,0,1
+r3_edge_20tabs,edge,20,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,885.1000000014901,693.1000000014901,60.600000001490116,250,919.1,0,1
+r3_edge_20tabs,edge,20,3,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,242.70000000298023,200.90000000596046,74.40000000596046,62,288.2,0,1
+r3_edge_20tabs,edge,20,3,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,581.8999999985099,227.09999999403954,75.79999999701977,91,609.6,0,1
+r3_edge_20tabs,edge,20,3,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,899.8000000044703,280.70000000298023,53.100000001490116,153,926.7,0,1
+r3_edge_20tabs,edge,20,3,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,270.6000000014901,245.20000000298023,72.90000000596046,28,302.6,0,1
+r3_edge_20tabs,edge,20,3,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,466.20000000298023,338.8999999985099,51.899999998509884,44,492.5,0,1
+r3_edge_20tabs,edge,20,3,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,3163.7999999970198,834.2999999970198,170.39999999850988,89,3194.8,0,1
+r3_edge_20tabs,edge,20,3,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,476.6000000014901,387.1000000014901,56.399999998509884,50,497.1,0,1
+r3_edge_20tabs,edge,20,3,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2788.8000000044703,2234.60000000149,244.30000000447035,195,2810.2,0,1
+r3_edge_20tabs,edge,20,3,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,1081.6999999955297,827.3999999985099,615.1000000014901,56,1108.1,0,1
+r3_edge_20tabs,edge,20,3,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1822.2999999970198,515.2999999970198,74.19999999552965,205,1876.6,0,1
+r3_edge_20tabs,edge,20,3,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,641.8000000044703,432.6000000014901,74.39999999850988,137,687.8,0,1
+r3_edge_20tabs,edge,20,3,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1718.3999999985099,724.8000000044703,230.80000000447035,140,1754.2,0,1
+r3_edge_20tabs,edge,20,3,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,847.5,218.90000000596046,25.5,65,894.8,0,1
+r3_edge_20tabs,edge,20,3,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,818.3000000044703,443.80000000447035,37.600000001490116,89,856.1,0,1
+r3_edge_20tabs,edge,20,3,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,2347.1999999955297,463.1000000014901,131.39999999850988,157,2372.0,0,1
+r3_brave_10tabs,brave,10,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,352.30000000447035,287.70000000298023,109.10000000149012,22,379.3,0,1
+r3_brave_10tabs,brave,10,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,750.8999999985099,401.59999999403954,85.19999999552965,93,845.8,0,1
+r3_brave_10tabs,brave,10,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,5457.20000000298,1609.7000000029802,1197.3999999985099,130,5474.8,0,1
+r3_brave_10tabs,brave,10,3,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1126.9000000059605,896.6000000014901,100.60000000149012,26,2215.9,0,1
+r3_brave_10tabs,brave,10,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,806.2999999970198,648.7999999970198,62.29999999701977,250,830.8,0,1
+r3_brave_10tabs,brave,10,3,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,263.3999999985099,256.3999999985099,80.09999999403954,64,318.4,0,1
+r3_brave_10tabs,brave,10,3,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,519.6000000014901,356.80000000447035,79.70000000298023,77,538.0,0,1
+r3_brave_10tabs,brave,10,3,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1177.8999999985099,309.6000000014901,49.600000001490116,156,1195.7,0,1
+r3_brave_10tabs,brave,10,3,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,297.6000000014901,279.5,84.60000000149012,19,318.5,0,1
+r3_brave_10tabs,brave,10,3,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,516.1999999955297,458.29999999701977,61.29999999701977,44,529.1,0,1
+r3_chrome_5tabs,chrome,5,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,344.29999999701977,281.3999999985099,109.5,22,370.1,0,1
+r3_chrome_5tabs,chrome,5,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,378.5,307.3999999985099,78.09999999403954,80,425.7,0,1
+r3_chrome_5tabs,chrome,5,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4751.29999999702,972.2000000029802,487.6000000014901,130,4767.4,0,1
+r3_chrome_5tabs,chrome,5,3,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1083.7999999970198,290.3999999985099,77.60000000149012,25,2057.8,0,1
+r3_chrome_5tabs,chrome,5,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,820.2999999970198,589.1000000014901,52.5,250,856.6,0,1
+r3_brave_1tabs,brave,1,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,371.20000000298023,274.80000000447035,106.89999999850988,22,403.9,0,1
+r3_chrome_10tabs,chrome,10,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,344.79999999701977,280,100.29999999701977,22,370.1,0,1
+r3_chrome_10tabs,chrome,10,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,377.1000000014901,304.20000000298023,75.70000000298023,80,472.4,0,1
+r3_chrome_10tabs,chrome,10,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1054.3000000044703,1050.2000000029802,564.1000000014901,104,1108.2,0,1
+r3_chrome_10tabs,chrome,10,3,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,931.1000000014901,391.5,94.79999999701977,25,1998.8,0,1
+r3_chrome_10tabs,chrome,10,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,826.3999999985099,653.5,59,250,847.5,0,1
+r3_chrome_10tabs,chrome,10,3,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,271.30000000447035,214.20000000298023,75.10000000149012,62,292.4,0,1
+r3_chrome_10tabs,chrome,10,3,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,603.8999999985099,337.3999999985099,74.5,92,617.7,0,1
+r3_chrome_10tabs,chrome,10,3,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,952.2999999970198,345.79999999701977,44.29999999701977,154,968.0,0,1
+r3_chrome_10tabs,chrome,10,3,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,269.1000000014901,253.70000000298023,71,19,284.0,0,1
+r3_chrome_10tabs,chrome,10,3,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,469.5,369.8999999985099,69.5,44,480.6,0,1
+r3_chrome_1tabs,chrome,1,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,332.80000000447035,278.20000000298023,101.10000000149012,22,359.0,0,1
+r3_edge_10tabs,edge,10,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,311.19999999552965,253.79999999701977,80.39999999850988,22,344.3,0,1
+r3_edge_10tabs,edge,10,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,548.8999999985099,313.29999999701977,74.60000000149012,85,574.8,0,1
+r3_edge_10tabs,edge,10,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4885.70000000298,1080.8000000044703,612.1000000014901,130,4911.2,0,1
+r3_edge_10tabs,edge,10,3,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1140.5,901,121.10000000149012,25,2206.3,0,1
+r3_edge_10tabs,edge,10,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,827,613.5,60,250,858.9,0,1
+r3_edge_10tabs,edge,10,3,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,243.29999999701977,235.09999999403954,75.39999999850988,55,271.4,0,1
+r3_edge_10tabs,edge,10,3,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,590.7999999970198,240.79999999701977,81.59999999403954,91,624.0,0,1
+r3_edge_10tabs,edge,10,3,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,887.6999999955297,274.8999999985099,50.19999999552965,154,911.6,0,1
+r3_edge_10tabs,edge,10,3,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,264.5,240.80000000447035,78.39999999850988,19,289.2,0,1
+r3_edge_10tabs,edge,10,3,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,470.30000000447035,372.30000000447035,48.80000000447035,44,490.7,0,1
+r3_firefox_1tabs,firefox,1,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,381,263,110,24,385.6,0,1
+r3_edge_5tabs,edge,5,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,420.30000000447035,353.3999999985099,92.5,22,455.9,0,1
+r3_edge_5tabs,edge,5,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,555.7999999970198,327,77.89999999850988,84,580.5,0,1
+r3_edge_5tabs,edge,5,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,5082.60000000149,1295.7999999970198,821.5,130,5107.2,0,1
+r3_edge_5tabs,edge,5,3,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1138.6000000014901,911.2000000029802,104.89999999850988,37,2220.1,0,1
+r3_edge_5tabs,edge,5,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,751.5,704.8999999985099,60.29999999701977,250,844.8,0,1
+r3_chrome_20tabs,chrome,20,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,332.8999999985099,268.80000000447035,100.60000000149012,24,375.6,0,1
+r3_chrome_20tabs,chrome,20,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,379.59999999403954,303.3999999985099,76.79999999701977,80,449.0,0,1
+r3_chrome_20tabs,chrome,20,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,945.7999999970198,942.1999999955297,483.69999999552965,104,995.7,0,1
+r3_chrome_20tabs,chrome,20,3,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1131.8000000044703,903.9000000059605,113.40000000596046,25,2103.6,0,1
+r3_chrome_20tabs,chrome,20,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,788.5999999940395,662.6999999955297,57.79999999701977,250,812.3,0,1
+r3_chrome_20tabs,chrome,20,3,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,260.1000000014901,217.79999999701977,81.39999999850988,62,290.1,0,1
+r3_chrome_20tabs,chrome,20,3,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,581.4000000059605,319,74,92,603.5,0,1
+r3_chrome_20tabs,chrome,20,3,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,895.4000000059605,263.1000000014901,51.80000000447035,152,912.7,0,1
+r3_chrome_20tabs,chrome,20,3,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,279.3999999985099,258.69999999552965,80.69999999552965,19,292.3,0,1
+r3_chrome_20tabs,chrome,20,3,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,473.6000000014901,368.80000000447035,50.80000000447035,44,484.1,0,1
+r3_chrome_20tabs,chrome,20,3,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2848.8000000044703,832.1000000014901,161.60000000149012,87,2861.1,0,1
+r3_chrome_20tabs,chrome,20,3,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,605.7000000029802,511.5,75.89999999850988,50,620.4,0,1
+r3_chrome_20tabs,chrome,20,3,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1717.2999999970198,1171.5,287,192,1739.3,0,1
+r3_chrome_20tabs,chrome,20,3,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,2688.39999999851,2428.2999999970198,2211.5,61,2710.9,0,1
+r3_chrome_20tabs,chrome,20,3,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1795.2000000029802,525.1000000014901,77.60000000149012,207,1835.6,0,1
+r3_chrome_20tabs,chrome,20,3,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,662.7999999970198,543.2999999970198,74,137,686.2,0,1
+r3_chrome_20tabs,chrome,20,3,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1582.3000000044703,701.5,201.10000000149012,140,1626.3,0,1
+r3_chrome_20tabs,chrome,20,3,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,825.5999999940395,265.29999999701977,32.69999999552965,65,881.8,0,1
+r3_chrome_20tabs,chrome,20,3,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,839.6000000014901,445.6000000014901,53.399999998509884,86,879.4,0,1
+r3_chrome_20tabs,chrome,20,3,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,27442.5,3784.7000000029802,3466.3000000044703,163,27459.7,0,1
+r3_brave_5tabs,brave,5,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,383.79999999701977,297.8999999985099,103.69999999552965,22,409.8,0,1
+r3_brave_5tabs,brave,5,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,629.1000000014901,356.5,87.39999999850988,83,641.1,0,1
+r3_brave_5tabs,brave,5,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4805.5,1034,538.1000000014901,130,4824.9,0,1
+r3_brave_5tabs,brave,5,3,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1261.1000000014901,923.4000000059605,105.40000000596046,30,2234.3,0,1
+r3_brave_5tabs,brave,5,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,768.3000000044703,671.3000000044703,58.5,250,783.8,0,1
+r3_firefox_5tabs,firefox,5,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,1002,885,307,25,1031.7,0,1
+r3_firefox_5tabs,firefox,5,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,324,311,81,71,329.0,0,1
+r3_firefox_5tabs,firefox,5,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4811,926,540,145,4813.7,0,1
+r3_firefox_5tabs,firefox,5,3,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,957,938,113,16,1949.3,0,1
+r3_firefox_5tabs,firefox,5,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,716,687,73,250,719.8,0,1
+r3_firefox_10tabs,firefox,10,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,354,250,106,24,359.5,0,1
+r3_firefox_10tabs,firefox,10,3,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,350,323,84,71,354.6,0,1
+r3_firefox_10tabs,firefox,10,3,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4791,891,514,138,4794.1,0,1
+r3_firefox_10tabs,firefox,10,3,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,933,914,112,15,1923.0,0,1
+r3_firefox_10tabs,firefox,10,3,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,987,629,61,250,989.2,0,1
+r3_firefox_10tabs,firefox,10,3,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,265,216,79,64,267.7,0,1
+r3_firefox_10tabs,firefox,10,3,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,508,286,75,94,511.7,0,1
+r3_firefox_10tabs,firefox,10,3,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,820,247,51,143,823.5,0,1
+r3_firefox_10tabs,firefox,10,3,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,244,206,75,20,248.8,0,1
+r3_firefox_10tabs,firefox,10,3,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,533,249,66,44,535.2,0,1
+r3_edge_1tabs,edge,1,3,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,333,272.3999999985099,97.80000000447035,22,436.5,0,1
+r4_chrome_5tabs,chrome,5,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,395.80000000447035,278.5,99.10000000149012,24,402.4,0,1
+r4_chrome_5tabs,chrome,5,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,375,302.30000000447035,76.90000000596046,79,383.9,0,1
+r4_chrome_5tabs,chrome,5,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4791.89999999851,991.2000000029802,526.6000000014901,130,4805.3,0,1
+r4_chrome_5tabs,chrome,5,4,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1361.6000000014901,960.8999999985099,121,25,2319.5,0,1
+r4_chrome_5tabs,chrome,5,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,780.3999999985099,683.8999999985099,59.19999999552965,250,817.6,0,1
+r4_edge_20tabs,edge,20,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,318.80000000447035,273.80000000447035,95.10000000149012,24,356.8,0,1
+r4_edge_20tabs,edge,20,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,551.1999999955297,333.19999999552965,78.79999999701977,85,571.9,0,1
+r4_edge_20tabs,edge,20,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4788.89999999851,975.3000000044703,511.3999999985099,130,4811.3,0,1
+r4_edge_20tabs,edge,20,4,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1126.8999999985099,905.7999999970198,113.29999999701977,25,2091.3,0,1
+r4_edge_20tabs,edge,20,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,818.7999999970198,623.5999999940395,55.599999994039536,250,844.7,0,1
+r4_edge_20tabs,edge,20,4,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,258.5,205.80000000447035,77.20000000298023,62,291.9,0,1
+r4_edge_20tabs,edge,20,4,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,472.19999999552965,314.79999999701977,76.09999999403954,78,492.5,0,1
+r4_edge_20tabs,edge,20,4,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,888.7000000029802,271.8999999985099,44.30000000447035,153,942.4,0,1
+r4_edge_20tabs,edge,20,4,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,279.59999999403954,263.59999999403954,74.59999999403954,26,328.3,0,1
+r4_edge_20tabs,edge,20,4,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,477.90000000596046,358.40000000596046,51.80000000447035,44,500.9,0,1
+r4_edge_20tabs,edge,20,4,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2777.89999999851,805.8999999985099,158.69999999552965,87,2813.5,0,1
+r4_edge_20tabs,edge,20,4,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,459.80000000447035,372.6000000014901,52,51,476.5,0,1
+r4_edge_20tabs,edge,20,4,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2609.89999999851,2084.60000000149,277.19999999552965,195,2631.9,0,1
+r4_edge_20tabs,edge,20,4,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,3456.10000000149,3202.9000000059605,2988.5,56,3484.2,0,1
+r4_edge_20tabs,edge,20,4,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1871.7000000029802,509.3999999985099,77,203,1902.2,0,1
+r4_edge_20tabs,edge,20,4,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,654.1000000014901,526.8999999985099,72.70000000298023,137,712.2,0,1
+r4_edge_20tabs,edge,20,4,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,873.7999999970198,694.1000000014901,208,36,933.7,0,1
+r4_edge_20tabs,edge,20,4,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,818.6000000014901,225.70000000298023,28.700000002980232,64,870.6,0,1
+r4_edge_20tabs,edge,20,4,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,816.8999999985099,244.39999999850988,37.899999998509884,89,858.6,0,1
+r4_edge_20tabs,edge,20,4,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,2340.8000000044703,431.70000000298023,119,155,2360.9,0,1
+r4_brave_5tabs,brave,5,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,341.3999999985099,277.3999999985099,101.89999999850988,22,369.2,0,1
+r4_brave_5tabs,brave,5,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,630.7999999970198,353.8999999985099,84.70000000298023,84,642.7,0,1
+r4_brave_5tabs,brave,5,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1007.1000000014901,944.8999999985099,532.2999999970198,106,1061.0,0,1
+r4_brave_5tabs,brave,5,4,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1224.7000000029802,909.5,82.70000000298023,25,2191.9,0,1
+r4_brave_5tabs,brave,5,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,824.8999999985099,712.6000000014901,79.5,250,843.5,0,1
+r4_edge_1tabs,edge,1,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,350,281,94.10000000149012,22,386.0,0,1
+r4_edge_10tabs,edge,10,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,309,261.80000000447035,93,22,344.9,0,1
+r4_edge_10tabs,edge,10,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,563.8999999985099,336.59999999403954,75.79999999701977,84,658.3,0,1
+r4_edge_10tabs,edge,10,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4804.20000000298,1009.6000000014901,542.7000000029802,130,4827.0,0,1
+r4_edge_10tabs,edge,10,4,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1120.0999999940395,898.0999999940395,88.59999999403954,28,2085.3,0,1
+r4_edge_10tabs,edge,10,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,771.7999999970198,669.3999999985099,60.29999999701977,250,814.7,0,1
+r4_edge_10tabs,edge,10,4,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,252.29999999701977,203.5,72.39999999850988,62,285.4,0,1
+r4_edge_10tabs,edge,10,4,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,551.2000000029802,227.70000000298023,76.40000000596046,92,571.2,0,1
+r4_edge_10tabs,edge,10,4,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,869.7000000029802,266.20000000298023,43.79999999701977,153,895.4,0,1
+r4_edge_10tabs,edge,10,4,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,261.8999999985099,240.80000000447035,69.80000000447035,19,287.4,0,1
+r4_edge_10tabs,edge,10,4,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,530.1000000014901,396.29999999701977,102,45,572.7,0,1
+r4_firefox_10tabs,firefox,10,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,366,248,103,24,369.4,0,1
+r4_firefox_10tabs,firefox,10,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,538,308,80,81,540.5,0,1
+r4_firefox_10tabs,firefox,10,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,886,862,472,99,889.7,0,1
+r4_firefox_10tabs,firefox,10,4,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,959,930,116,19,1958.2,0,1
+r4_firefox_10tabs,firefox,10,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,879,850,93,250,911.2,0,1
+r4_firefox_10tabs,firefox,10,4,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,266,215,78,64,269.7,0,1
+r4_firefox_10tabs,firefox,10,4,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,371,282,77,75,375.1,0,1
+r4_firefox_10tabs,firefox,10,4,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,823,249,53,144,828.2,0,1
+r4_firefox_10tabs,firefox,10,4,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,229,213,82,20,235.5,0,1
+r4_firefox_10tabs,firefox,10,4,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,546,223,64,45,551.1,0,1
+r4_chrome_1tabs,chrome,1,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,341.1000000014901,276.30000000447035,100.5,22,367.2,0,1
+r4_chrome_20tabs,chrome,20,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,323,260.80000000447035,98.30000000447035,22,348.0,0,1
+r4_chrome_20tabs,chrome,20,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,374.20000000298023,299.8999999985099,78.60000000149012,80,445.0,0,1
+r4_chrome_20tabs,chrome,20,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4763.10000000149,961.6000000014901,486,130,4778.9,0,1
+r4_chrome_20tabs,chrome,20,4,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1371.5,957.4000000059605,116.80000000447035,32,2332.0,0,1
+r4_chrome_20tabs,chrome,20,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,757.2999999970198,638.8999999985099,56,250,806.3,0,1
+r4_chrome_20tabs,chrome,20,4,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,258.1000000014901,216.20000000298023,77.20000000298023,62,291.6,0,1
+r4_chrome_20tabs,chrome,20,4,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,605.7999999970198,334.20000000298023,76.20000000298023,95,653.7,0,1
+r4_chrome_20tabs,chrome,20,4,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,886.1000000014901,271.1000000014901,44.5,158,929.0,0,1
+r4_chrome_20tabs,chrome,20,4,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,270.5,249.29999999701977,72.19999999552965,19,286.4,0,1
+r4_chrome_20tabs,chrome,20,4,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,457.1000000014901,376.20000000298023,49.30000000447035,44,467.6,0,1
+r4_chrome_20tabs,chrome,20,4,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2821.60000000149,825.5,159.39999999850988,87,2833.8,0,1
+r4_chrome_20tabs,chrome,20,4,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,523.6999999955297,434.69999999552965,76.29999999701977,50,558.3,0,1
+r4_chrome_20tabs,chrome,20,4,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2547.0999999940395,2024.8999999985099,224.09999999403954,194,2565.4,0,1
+r4_chrome_20tabs,chrome,20,4,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,761.2999999970198,515.7999999970198,291.19999999552965,56,776.0,0,1
+r4_chrome_20tabs,chrome,20,4,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1833.1999999955297,549.6999999955297,74.79999999701977,208,1910.6,0,1
+r4_chrome_20tabs,chrome,20,4,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,656.5999999940395,533.8999999985099,73,137,679.0,0,1
+r4_chrome_20tabs,chrome,20,4,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1768.5,681.6999999955297,195.39999999850988,142,1809.2,0,1
+r4_chrome_20tabs,chrome,20,4,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,835.3999999985099,281.8999999985099,48.80000000447035,64,887.7,0,1
+r4_chrome_20tabs,chrome,20,4,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,824.2000000029802,440.5,34.80000000447035,89,871.9,0,1
+r4_chrome_20tabs,chrome,20,4,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,2281.1999999955297,467.6000000014901,150.69999999552965,147,2298.8,0,1
+r4_brave_10tabs,brave,10,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,358.5,295.1000000014901,105.5,24,366.6,0,1
+r4_brave_10tabs,brave,10,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,634.4000000059605,358.70000000298023,83.80000000447035,84,646.0,0,1
+r4_brave_10tabs,brave,10,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1055.3999999985099,996,573.3999999985099,106,1103.1,0,1
+r4_brave_10tabs,brave,10,4,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1338.2000000029802,931.6000000014901,117.80000000447035,25,2309.2,0,1
+r4_brave_10tabs,brave,10,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,953.5,855.1000000014901,63.399999998509884,250,970.9,0,1
+r4_brave_10tabs,brave,10,4,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,271,216.89999999850988,81.29999999701977,62,313.2,0,1
+r4_brave_10tabs,brave,10,4,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,550.7999999970198,385.29999999701977,80.10000000149012,76,567.5,0,1
+r4_brave_10tabs,brave,10,4,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1157,304.3999999985099,55.79999999701977,156,1171.7,0,1
+r4_brave_10tabs,brave,10,4,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,302.29999999701977,283.5,84.10000000149012,19,320.8,0,1
+r4_brave_10tabs,brave,10,4,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,516.0999999940395,450.8999999985099,66.19999999552965,44,532.6,0,1
+r4_edge_5tabs,edge,5,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,318.20000000298023,271.8999999985099,90.5,24,334.9,0,1
+r4_edge_5tabs,edge,5,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,556.1000000014901,337.5,78.70000000298023,85,573.6,0,1
+r4_edge_5tabs,edge,5,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,967.7999999970198,963,512.6000000014901,104,1035.3,0,1
+r4_edge_5tabs,edge,5,4,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1065.8999999985099,320.30000000447035,117.20000000298023,25,2043.5,0,1
+r4_edge_5tabs,edge,5,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,752.5999999940395,626.7999999970198,59,250,799.3,0,1
+r4_firefox_1tabs,firefox,1,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,361,251,100,23,365.9,0,1
+r4_firefox_20tabs,firefox,20,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,365,258,106,24,371.5,0,1
+r4_firefox_20tabs,firefox,20,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,535,299,82,80,537.3,0,1
+r4_firefox_20tabs,firefox,20,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,946,924,537,99,949.2,0,1
+r4_firefox_20tabs,firefox,20,4,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,954,935,120,15,1936.4,0,1
+r4_firefox_20tabs,firefox,20,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,743,738,63,250,747.4,0,1
+r4_firefox_20tabs,firefox,20,4,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,259,213,77,64,297.7,0,1
+r4_firefox_20tabs,firefox,20,4,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,518,290,78,93,525.2,0,1
+r4_firefox_20tabs,firefox,20,4,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,776,243,53,143,781.2,0,1
+r4_firefox_20tabs,firefox,20,4,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,240,212,78,20,246.9,0,1
+r4_firefox_20tabs,firefox,20,4,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,514,240,55,44,518.5,0,1
+r4_firefox_20tabs,firefox,20,4,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,3429,652,160,93,3432.1,0,1
+r4_firefox_20tabs,firefox,20,4,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,419,345,65,54,424.6,0,1
+r4_firefox_20tabs,firefox,20,4,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2634,2146,264,193,2638.0,0,1
+r4_firefox_20tabs,firefox,20,4,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,738,500,348,57,740.0,0,1
+r4_firefox_20tabs,firefox,20,4,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1589,418,84,194,1592.9,0,1
+r4_firefox_20tabs,firefox,20,4,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,556,349,78,136,559.1,0,1
+r4_firefox_20tabs,firefox,20,4,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,1520,934,212,100,1524.5,0,1
+r4_firefox_20tabs,firefox,20,4,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,2517,825,486,75,2549.4,0,1
+r4_firefox_20tabs,firefox,20,4,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,1109,265,81,98,1113.1,0,1
+r4_firefox_20tabs,firefox,20,4,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,628,358,157,82,657.5,0,1
+r4_brave_1tabs,brave,1,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,354.5,294.29999999701977,106.39999999850988,22,381.8,0,1
+r4_firefox_5tabs,firefox,5,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,351,252,105,24,356.7,0,1
+r4_firefox_5tabs,firefox,5,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,521,299,81,81,524.4,0,1
+r4_firefox_5tabs,firefox,5,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4774,902,512,146,4777.7,0,1
+r4_firefox_5tabs,firefox,5,4,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,951,931,125,16,1930.0,0,1
+r4_firefox_5tabs,firefox,5,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,661,637,64,250,665.7,0,1
+r4_chrome_10tabs,chrome,10,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,350.6000000014901,271.1000000014901,94.30000000447035,22,376.7,0,1
+r4_chrome_10tabs,chrome,10,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,379.20000000298023,305.70000000298023,74,80,468.4,0,1
+r4_chrome_10tabs,chrome,10,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4858.60000000149,974.7000000029802,588.5,132,4889.4,0,1
+r4_chrome_10tabs,chrome,10,4,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1342.5,943.3999999985099,99.20000000298023,29,2303.4,0,1
+r4_chrome_10tabs,chrome,10,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,761.8000000044703,637.8000000044703,69.70000000298023,250,792.0,0,1
+r4_chrome_10tabs,chrome,10,4,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,269.29999999701977,216,77.29999999701977,62,292.4,0,1
+r4_chrome_10tabs,chrome,10,4,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,614.1999999955297,345.69999999552965,74.79999999701977,92,627.3,0,1
+r4_chrome_10tabs,chrome,10,4,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,906,277.29999999701977,46.29999999701977,155,922.7,0,1
+r4_chrome_10tabs,chrome,10,4,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,268,245.89999999850988,75.19999999552965,19,279.4,0,1
+r4_chrome_10tabs,chrome,10,4,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,453.80000000447035,366.70000000298023,47.70000000298023,44,464.4,0,1
+r4_brave_20tabs,brave,20,4,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,364.19999999552965,291.09999999403954,106.5,22,391.9,0,1
+r4_brave_20tabs,brave,20,4,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,633.3999999985099,380.8999999985099,83.89999999850988,83,661.6,0,1
+r4_brave_20tabs,brave,20,4,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4806.19999999553,939.5,537.8999999985099,130,4824.9,0,1
+r4_brave_20tabs,brave,20,4,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1181.7999999970198,914.2999999970198,122.89999999850988,24,2224.6,0,1
+r4_brave_20tabs,brave,20,4,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,812.2000000029802,708.3000000044703,64.10000000149012,250,827.6,0,1
+r4_brave_20tabs,brave,20,4,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,283.3999999985099,234.60000000149012,80.5,62,314.0,0,1
+r4_brave_20tabs,brave,20,4,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,642.8000000044703,356.20000000298023,81.80000000447035,92,660.7,0,1
+r4_brave_20tabs,brave,20,4,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1083.4000000059605,304.30000000447035,55.20000000298023,152,1098.9,0,1
+r4_brave_20tabs,brave,20,4,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,288.69999999552965,270.5,80.89999999850988,19,302.9,0,1
+r4_brave_20tabs,brave,20,4,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,508.20000000298023,428.8999999985099,54,44,523.2,0,1
+r4_brave_20tabs,brave,20,4,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2872.89999999851,867.1000000014901,171.79999999701977,87,2887.3,0,1
+r4_brave_20tabs,brave,20,4,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,524.2999999970198,430.3999999985099,58.899999998509884,50,538.6,0,1
+r4_brave_20tabs,brave,20,4,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2695.9000000059605,2188,273.40000000596046,193,2710.7,0,1
+r4_brave_20tabs,brave,20,4,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,2265.39999999851,2027.3000000044703,1767.7000000029802,56,2284.8,0,1
+r4_brave_20tabs,brave,20,4,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1913,583.6000000014901,79.10000000149012,205,1941.0,0,1
+r4_brave_20tabs,brave,20,4,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,691.1999999955297,572.1999999955297,99.79999999701977,136,715.7,0,1
+r4_brave_20tabs,brave,20,4,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1733.6000000014901,740.3999999985099,227.39999999850988,140,1775.4,0,1
+r4_brave_20tabs,brave,20,4,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,841.3999999985099,286.20000000298023,32.30000000447035,62,863.5,0,1
+r4_brave_20tabs,brave,20,4,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,892.3999999985099,268.30000000447035,39.100000001490116,86,915.9,0,1
+r4_brave_20tabs,brave,20,4,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,3076.2999999970198,453.5,115.39999999850988,167,3098.0,0,1
+r5_brave_1tabs,brave,1,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,348.5,289.5,106.5,24,356.3,0,1
+r5_firefox_20tabs,firefox,20,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,366,243,102,24,370.3,0,1
+r5_firefox_20tabs,firefox,20,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,536,311,76,81,538.8,0,1
+r5_firefox_20tabs,firefox,20,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4791,912,528,144,4796.5,0,1
+r5_firefox_20tabs,firefox,20,5,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,942,917,123,17,1915.5,0,1
+r5_firefox_20tabs,firefox,20,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,709,660,74,250,711.3,0,1
+r5_firefox_20tabs,firefox,20,5,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,252,206,78,64,255.5,0,1
+r5_firefox_20tabs,firefox,20,5,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,510,280,77,94,513.0,0,1
+r5_firefox_20tabs,firefox,20,5,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,913,248,52,148,918.0,0,1
+r5_firefox_20tabs,firefox,20,5,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,248,220,82,21,253.8,0,1
+r5_firefox_20tabs,firefox,20,5,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,521,245,56,44,524.4,0,1
+r5_firefox_20tabs,firefox,20,5,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,3222,658,166,89,3226.0,0,1
+r5_firefox_20tabs,firefox,20,5,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,468,380,67,59,496.4,0,1
+r5_firefox_20tabs,firefox,20,5,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1285,772,95,192,1287.4,0,1
+r5_firefox_20tabs,firefox,20,5,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,543,298,156,57,568.6,0,1
+r5_firefox_20tabs,firefox,20,5,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1596,435,82,194,1601.4,0,1
+r5_firefox_20tabs,firefox,20,5,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,558,350,75,136,560.7,0,1
+r5_firefox_20tabs,firefox,20,5,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,1442,892,215,100,1446.4,0,1
+r5_firefox_20tabs,firefox,20,5,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1427,199,32,74,1430.0,0,1
+r5_firefox_20tabs,firefox,20,5,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,1157,396,35,97,1163.1,0,1
+r5_firefox_20tabs,firefox,20,5,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,592,275,137,83,622.6,0,1
+r5_firefox_10tabs,firefox,10,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,377,257,108,24,383.9,0,1
+r5_firefox_10tabs,firefox,10,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,547,286,80,81,550.0,0,1
+r5_firefox_10tabs,firefox,10,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,922,897,513,99,924.7,0,1
+r5_firefox_10tabs,firefox,10,5,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,947,911,98,18,1958.4,0,1
+r5_firefox_10tabs,firefox,10,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,708,684,78,250,712.3,0,1
+r5_firefox_10tabs,firefox,10,5,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,269,220,77,64,271.9,0,1
+r5_firefox_10tabs,firefox,10,5,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,370,272,79,75,373.6,0,1
+r5_firefox_10tabs,firefox,10,5,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,806,245,54,143,809.2,0,1
+r5_firefox_10tabs,firefox,10,5,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,247,214,77,20,251.8,0,1
+r5_firefox_10tabs,firefox,10,5,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,585,257,54,45,589.4,0,1
+r5_brave_5tabs,brave,5,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,338.8999999985099,289.20000000298023,106.10000000149012,22,367.1,0,1
+r5_brave_5tabs,brave,5,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,396.5,351,81,80,471.5,0,1
+r5_brave_5tabs,brave,5,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1065.3000000044703,1005.4000000059605,605.8000000044703,106,1111.1,0,1
+r5_brave_5tabs,brave,5,5,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1145.5,910.5,108.30000000447035,25,2085.4,0,1
+r5_brave_5tabs,brave,5,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,853.2000000029802,743.2000000029802,66.10000000149012,250,869.6,0,1
+r5_chrome_5tabs,chrome,5,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,338.69999999552965,276,102.59999999403954,22,363.7,0,1
+r5_chrome_5tabs,chrome,5,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,363.5,317.70000000298023,76.10000000149012,77,383.2,0,1
+r5_chrome_5tabs,chrome,5,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4839.69999999553,1033,551.7999999970198,130,4855.6,0,1
+r5_chrome_5tabs,chrome,5,5,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1367.8999999985099,965.1000000014901,105.39999999850988,24,2293.3,0,1
+r5_chrome_5tabs,chrome,5,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,837.3000000044703,650,62.80000000447035,250,896.1,0,1
+r5_edge_5tabs,edge,5,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,310.79999999701977,249.39999999850988,87.89999999850988,22,350.7,0,1
+r5_edge_5tabs,edge,5,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,562.7999999970198,332.19999999552965,77,84,587.2,0,1
+r5_edge_5tabs,edge,5,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1069.5,1063.8999999985099,582.6999999955297,104,1115.6,0,1
+r5_edge_5tabs,edge,5,5,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,959.7999999970198,904.5,106.59999999403954,27,2072.8,0,1
+r5_edge_5tabs,edge,5,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,864.8000000044703,644.6000000014901,60.399999998509884,250,891.5,0,1
+r5_firefox_1tabs,firefox,1,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,353,243,110,23,357.5,0,1
+r5_edge_20tabs,edge,20,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,295.59999999403954,294,85.59999999403954,22,336.4,0,1
+r5_edge_20tabs,edge,20,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,553.2999999970198,340.79999999701977,76.39999999850988,84,568.4,0,1
+r5_edge_20tabs,edge,20,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4898.30000000447,1099.7000000029802,637.7000000029802,130,4917.9,0,1
+r5_edge_20tabs,edge,20,5,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1107.1999999955297,884,93,27,2038.6,0,1
+r5_edge_20tabs,edge,20,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,762.2000000029802,655.1000000014901,66.70000000298023,250,808.1,0,1
+r5_edge_20tabs,edge,20,5,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,261.5,213,74.69999999552965,62,297.8,0,1
+r5_edge_20tabs,edge,20,5,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,624.7000000029802,258,90.20000000298023,91,648.6,0,1
+r5_edge_20tabs,edge,20,5,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1029.3999999985099,274.09999999403954,51.69999999552965,158,1046.2,0,1
+r5_edge_20tabs,edge,20,5,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,261.1000000014901,243.39999999850988,73.70000000298023,19,284.4,0,1
+r5_edge_20tabs,edge,20,5,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,480.70000000298023,343.3999999985099,50,44,501.9,0,1
+r5_edge_20tabs,edge,20,5,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2825.89999999851,831.5999999940395,166.59999999403954,91,2884.4,0,1
+r5_edge_20tabs,edge,20,5,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,449.79999999701977,360.09999999403954,50.29999999701977,50,475.6,0,1
+r5_edge_20tabs,edge,20,5,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1489,994.1000000014901,215.70000000298023,195,1513.5,0,1
+r5_edge_20tabs,edge,20,5,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,1183.1000000014901,923.9000000059605,715.9000000059605,56,1213.0,0,1
+r5_edge_20tabs,edge,20,5,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1732.3999999985099,496.79999999701977,75.19999999552965,205,1783.7,0,1
+r5_edge_20tabs,edge,20,5,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,651,534.8999999985099,73.29999999701977,137,678.3,0,1
+r5_edge_20tabs,edge,20,5,17,https://www.spotify.com/,https://open.spotify.com/,Spotify – Web Player,1,,1627.2000000029802,718.7999999970198,214.5,122,1647.0,0,1
+r5_edge_20tabs,edge,20,5,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1882.6000000014901,1767,483.29999999701977,59,1907.4,0,1
+r5_edge_20tabs,edge,20,5,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,802.0999999940395,228.79999999701977,36.399999998509884,84,825.5,0,1
+r5_edge_20tabs,edge,20,5,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,2320.39999999851,442.6000000014901,117.89999999850988,159,2368.1,0,1
+r5_edge_10tabs,edge,10,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,312.5,251.80000000447035,92.20000000298023,22,346.6,0,1
+r5_edge_10tabs,edge,10,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,552.3999999985099,335.70000000298023,76.20000000298023,85,572.5,0,1
+r5_edge_10tabs,edge,10,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,5172.5,1405.5,915.1999999955297,130,5194.8,0,1
+r5_edge_10tabs,edge,10,5,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1098.7999999970198,351.3999999985099,155.5,25,2097.7,0,1
+r5_edge_10tabs,edge,10,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,779.5,673.3999999985099,79.89999999850988,250,820.9,0,1
+r5_edge_10tabs,edge,10,5,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,253.89999999850988,193.29999999701977,76.5,62,282.5,0,1
+r5_edge_10tabs,edge,10,5,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,583.8000000044703,312.40000000596046,76.5,91,606.5,0,1
+r5_edge_10tabs,edge,10,5,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,920.1999999955297,280.79999999701977,57.69999999552965,154,940.0,0,1
+r5_edge_10tabs,edge,10,5,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,267.5,249.79999999701977,76.10000000149012,19,293.1,0,1
+r5_edge_10tabs,edge,10,5,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,455.09999999403954,345.69999999552965,55,44,477.3,0,1
+r5_brave_20tabs,brave,20,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,367.30000000447035,289,111,22,395.7,0,1
+r5_brave_20tabs,brave,20,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,624,349.70000000298023,78.60000000149012,83,635.7,0,1
+r5_brave_20tabs,brave,20,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,1048.5,1041.9000000059605,539.8000000044703,106,1081.4,0,1
+r5_brave_20tabs,brave,20,5,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1280.5,888.5999999940395,75,32,2248.1,0,1
+r5_brave_20tabs,brave,20,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,886.6999999955297,770.7999999970198,67.29999999701977,250,899.7,0,1
+r5_brave_20tabs,brave,20,5,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,284.90000000596046,236.90000000596046,82,62,314.6,0,1
+r5_brave_20tabs,brave,20,5,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,522.7000000029802,355.70000000298023,80.20000000298023,77,540.5,0,1
+r5_brave_20tabs,brave,20,5,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1068.2999999970198,312.6000000014901,50.600000001490116,151,1085.4,0,1
+r5_brave_20tabs,brave,20,5,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,297,278.6000000014901,78.80000000447035,19,315.1,0,1
+r5_brave_20tabs,brave,20,5,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,506.5,449.20000000298023,57.600000001490116,44,523.5,0,1
+r5_brave_20tabs,brave,20,5,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2931.5,869.3000000044703,170.40000000596046,88,2950.4,0,1
+r5_brave_20tabs,brave,20,5,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,563.7000000029802,464.20000000298023,77.70000000298023,64,609.2,0,1
+r5_brave_20tabs,brave,20,5,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,1757.8000000044703,1250.3000000044703,78.80000000447035,187,1772.8,0,1
+r5_brave_20tabs,brave,20,5,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,2683.5,2439.2000000029802,2191.7000000029802,56,2717.5,0,1
+r5_brave_20tabs,brave,20,5,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1830.7999999970198,581.1000000014901,83.19999999552965,201,1857.3,0,1
+r5_brave_20tabs,brave,20,5,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,674.5999999940395,541.3999999985099,85.19999999552965,137,698.7,0,1
+r5_brave_20tabs,brave,20,5,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1574.6999999955297,708.6000000014901,211.60000000149012,141,1710.3,0,1
+r5_brave_20tabs,brave,20,5,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1689.5,817.0999999940395,584,66,1707.5,0,1
+r5_brave_20tabs,brave,20,5,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,884.3000000044703,281.90000000596046,43.5,85,905.7,0,1
+r5_brave_20tabs,brave,20,5,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,3972,546.6999999955297,203.09999999403954,170,3990.5,0,1
+r5_chrome_1tabs,chrome,1,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,383.5,322.1000000014901,101.20000000298023,25,425.5,0,1
+r5_chrome_10tabs,chrome,10,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,350.70000000298023,274.40000000596046,97.20000000298023,22,377.5,0,1
+r5_chrome_10tabs,chrome,10,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,372,298.19999999552965,71.69999999552965,80,382.4,0,1
+r5_chrome_10tabs,chrome,10,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4786.10000000149,903.7999999970198,520.8999999985099,130,4808.7,0,1
+r5_chrome_10tabs,chrome,10,5,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1343.3999999985099,937.6000000014901,85.10000000149012,33,2257.9,0,1
+r5_chrome_10tabs,chrome,10,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,761.8999999985099,644.3000000044703,60.399999998509884,250,791.0,0,1
+r5_chrome_10tabs,chrome,10,5,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,254.29999999701977,198.59999999403954,75.29999999701977,62,271.9,0,1
+r5_chrome_10tabs,chrome,10,5,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,575.1000000014901,242,78.5,96,597.8,0,1
+r5_chrome_10tabs,chrome,10,5,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,909,281.70000000298023,48.70000000298023,153,925.2,0,1
+r5_chrome_10tabs,chrome,10,5,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,268.80000000447035,247.90000000596046,75.20000000298023,19,282.2,0,1
+r5_chrome_10tabs,chrome,10,5,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,511.09999999403954,376.5,48.19999999552965,44,521.7,0,1
+r5_brave_10tabs,brave,10,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,410.09999999403954,295.19999999552965,104,26,421.4,0,1
+r5_brave_10tabs,brave,10,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,627.3000000044703,351.3999999985099,82.20000000298023,85,663.9,0,1
+r5_brave_10tabs,brave,10,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4807,1108.2999999970198,544,130,4827.3,0,1
+r5_brave_10tabs,brave,10,5,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1138.5,905.5999999940395,108.09999999403954,28,2228.8,0,1
+r5_brave_10tabs,brave,10,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,841.6000000014901,681.1000000014901,65.69999999552965,250,864.1,0,1
+r5_brave_10tabs,brave,10,5,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,267.29999999701977,260.8999999985099,79.29999999701977,62,289.6,0,1
+r5_brave_10tabs,brave,10,5,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,631.8000000044703,365.30000000447035,79.70000000298023,91,654.4,0,1
+r5_brave_10tabs,brave,10,5,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,1094.4000000059605,336.5,56.5,152,1109.9,0,1
+r5_brave_10tabs,brave,10,5,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,306.8999999985099,288.70000000298023,87.39999999850988,19,323.7,0,1
+r5_brave_10tabs,brave,10,5,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,546.5,449.1000000014901,52.5,44,560.0,0,1
+r5_firefox_5tabs,firefox,5,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,393,296,112,22,434.2,0,1
+r5_firefox_5tabs,firefox,5,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,317,301,81,71,321.3,0,1
+r5_firefox_5tabs,firefox,5,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,881,858,468,99,884.6,0,1
+r5_firefox_5tabs,firefox,5,5,4,https://www.youtube.com/,https://www.youtube.com/?themeRefresh=1,YouTube,1,,909,884,103,18,1874.4,0,1
+r5_firefox_5tabs,firefox,5,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,851,816,55,250,854.2,0,1
+r5_edge_1tabs,edge,1,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,356.8999999985099,291.8999999985099,90.09999999403954,22,391.3,0,1
+r5_chrome_20tabs,chrome,20,5,1,https://en.wikipedia.org/wiki/Web_browser,https://en.wikipedia.org/wiki/Web_browser,Web browser - Wikipedia,1,,334.1000000014901,267.70000000298023,93.89999999850988,22,361.4,0,1
+r5_chrome_20tabs,chrome,20,5,2,https://www.bbc.com/news,https://www.bbc.com/news,"BBC News - Breaking news, video and the latest top stories from the U.S. and around the world",1,,393.19999999552965,321.5,70.89999999850988,80,403.5,0,1
+r5_chrome_20tabs,chrome,20,5,3,https://github.com/microsoft/vscode,https://github.com/microsoft/vscode,GitHub - microsoft/vscode: Visual Studio Code · GitHub,1,,4821.20000000298,1020.6000000014901,536.2000000029802,130,4837.4,0,1
+r5_chrome_20tabs,chrome,20,5,4,https://www.youtube.com/,https://www.youtube.com/,YouTube,1,,1116.5,329.30000000447035,113.60000000149012,26,2107.4,0,1
+r5_chrome_20tabs,chrome,20,5,5,https://www.ikea.com/pl/pl/,https://www.ikea.com/pl/pl/,Sklepy IKEA - meble i wyposażenie wnętrz - IKEA,1,,736.5,617.5,59.100000001490116,250,765.5,0,1
+r5_chrome_20tabs,chrome,20,5,6,https://developer.mozilla.org/en-US/docs/Web/JavaScript,https://developer.mozilla.org/en-US/docs/Web/JavaScript,JavaScript | MDN,1,,252.09999999403954,212.59999999403954,74.89999999850988,62,338.3,0,1
+r5_chrome_20tabs,chrome,20,5,7,https://www.theguardian.com/international,https://www.theguardian.com/international,"Latest news, sport and opinion from the Guardian",1,,492.6000000014901,338.20000000298023,74.60000000149012,76,504.5,0,1
+r5_chrome_20tabs,chrome,20,5,8,https://www.onet.pl/,https://www.onet.pl/,Onet – Jesteś na bieżąco,1,,885.7999999970198,280.79999999701977,50.100000001490116,152,902.7,0,1
+r5_chrome_20tabs,chrome,20,5,9,https://www.python.org/,https://www.python.org/,Welcome to Python.org,1,,265.19999999552965,249.39999999850988,73.29999999701977,21,282.0,0,1
+r5_chrome_20tabs,chrome,20,5,10,https://www.apple.com/,https://www.apple.com/,Apple,1,,624.7999999970198,549.1000000014901,46.899999998509884,44,634.7,0,1
+r5_chrome_20tabs,chrome,20,5,11,https://www.cnn.com/,https://edition.cnn.com/,"Breaking News, Latest News and Videos | CNN",1,,2809,804.2000000029802,159.79999999701977,88,2822.8,0,1
+r5_chrome_20tabs,chrome,20,5,12,https://www.samsung.com/pl/,https://www.samsung.com/pl/,"Samsung Polska | Sklep online | Smartfony, TV, sprzęt AGD",1,,508,411.1000000014901,54.5,60,578.8,0,1
+r5_chrome_20tabs,chrome,20,5,13,https://www.microsoft.com/en-us/,https://www.microsoft.com/en-us/,"Microsoft – AI, Cloud, Productivity, Computing, Gaming & Apps",1,,2712.7000000029802,2204.89999999851,247.79999999701977,193,2729.7,0,1
+r5_chrome_20tabs,chrome,20,5,14,https://www.w3schools.com/,https://www.w3schools.com/,W3Schools Online Web Tutorials,1,,2795,2549.8000000044703,2337.3000000044703,56,2824.2,0,1
+r5_chrome_20tabs,chrome,20,5,15,https://www.theverge.com/,https://www.theverge.com/,The Verge,1,,1879.6000000014901,549.1000000014901,71.60000000149012,207,1897.5,0,1
+r5_chrome_20tabs,chrome,20,5,16,https://www.twitch.tv/directory,https://www.twitch.tv/directory,Twitch,1,,657,539.5,74.70000000298023,137,677.2,0,1
+r5_chrome_20tabs,chrome,20,5,17,https://www.spotify.com/,https://open.spotify.com/,"Spotify - Web Player: Listen to Music, Podcasts, and Audiobooks Online",1,,1728.8999999985099,701.3999999985099,217.70000000298023,141,1775.3,0,1
+r5_chrome_20tabs,chrome,20,5,18,https://www.lonelyplanet.com/,https://www.lonelyplanet.com/,Travel Guides & Travel Inspiration - Lonely Planet,1,,1092.5,280.40000000596046,29.700000002980232,65,1110.9,0,1
+r5_chrome_20tabs,chrome,20,5,19,https://www.aljazeera.com/,https://www.aljazeera.com/,"Breaking News, World News and Video from Al Jazeera",1,,832.2000000029802,427.20000000298023,35.399999998509884,84,849.4,0,1
+r5_chrome_20tabs,chrome,20,5,20,https://weather.com/,https://weather.com/?Goto=Redirected,"National and Local Weather Radar, Daily Forecast, Hurricane and information from The Weather Channel and weather.com",1,,2209.1999999955297,498.69999999552965,161.29999999701977,143,2230.4,0,1
