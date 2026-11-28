@@ -19,7 +19,7 @@ While a run is going, it checks every second all processes that belong to the br
 - **CPU**: the CPU time used by all browser processes, while loading and while idle,
 - **page load time**: `loadEventEnd` from the browser's Navigation Timing API, for every page.
 
-Every combination was run 5 times in a random order (seed 71519), plus one warm-up run per browser that is not counted, so 84 runs in total.
+Every combination was run 5 times in a random order, plus one warm-up run per browser that is not counted, so 84 runs in total.
 
 `analyze.py` reads the CSV files and makes the tables, statistical tests (Kruskal–Wallis, Mann–Whitney U with Holm correction) and figures that are in the paper.
 
